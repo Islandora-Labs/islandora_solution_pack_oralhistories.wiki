@@ -1,3 +1,5 @@
+### DRAFT
+
 When a WebVTT is uploaded as the transcript, an XML datastream is created for Solr indexing purposes.  In order to facilitate indexing, follow the following steps:
 
 1. 
