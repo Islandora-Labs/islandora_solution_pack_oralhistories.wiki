@@ -2,3 +2,4 @@
 * Overview
 * Installation
 * Configuration
+ * Indexing WebVTT files
