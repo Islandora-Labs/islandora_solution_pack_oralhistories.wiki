@@ -3,4 +3,4 @@
 * Installation
 * Configuration
  * [Basic indexing of WebVTT files](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Indexing-WebVTT-files)
-* [Extras - Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Extras)
+* [Extras (Overview)](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Extras)
