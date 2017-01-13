@@ -2,6 +2,7 @@
 * Overview
 * Installation
 * Configuration
+ * [Basic Indexing of transcript XML in Solr](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Configuration:--Basic-Indexing-of-transcript-XML-in-Solr)
  * [Basic indexing of WebVTT files](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Indexing-WebVTT-files)
 * [Extras (Overview)](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Extras)
  * [Test Solr Response Helper Script](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Extras:-Test-Solr-Response-script)
