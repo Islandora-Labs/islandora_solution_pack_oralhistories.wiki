@@ -4,7 +4,7 @@ When using transcript XML for transcripts, you must set up Solr appropriately.  
 1. Copy the XSLT file `xsl/or_transcript_solr.xslt` provided with Islandora Solution Pack Oral Histories into the proper location:
 
  ```
-  > cd var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/islandora_transforms
+  > cd /var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/islandora_transforms
   > cp  /var/www/drupal/sites/all/modules/islandora_solution_pack_oralhistories/xsl/or_transcript_solr.xslt ./
  ```
 2. Edit `foxmlToSolr.xslt`, located in `/var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/`.  Add the following line at the end of the other `<xsl:include/>` elements:
