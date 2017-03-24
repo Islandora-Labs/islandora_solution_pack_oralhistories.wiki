@@ -7,5 +7,5 @@
 * [Extras (Overview)](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Extras)
  * [Test Solr Response Helper Script](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Extras:-Test-Solr-Response-script)
 * Administrators
- * [Introduction for Administrators](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Administrators)
+    * [Introduction for Administrators](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Administrators)
  * 
