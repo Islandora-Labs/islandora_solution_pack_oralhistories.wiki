@@ -69,7 +69,7 @@ closing time stamp.[00:06:32.12]
 Figure x shows the a sample view of a video and a transcript in the
 Inqscribe window.
 
-![Inqscribe Image](../images/image02.png "Inqscribe")
+![Inqscribe Image](https://cloud.githubusercontent.com/assets/2915770/24310655/2cce867e-10a7-11e7-86d7-87d4b7bd39e6.png)
 
 
 1.  The video play window
