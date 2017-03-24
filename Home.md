@@ -12,4 +12,4 @@
     * [Converting tab delimited/text files created in Transcription Software into XML](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Converting-tab-delimited-text-files-created-in-Transcription-Software-into-XML)
     * [Final Ingest Package](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Final-Ingest-Package)
 * Front-End User Documentation
-    *[Introduction for Users](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Users)
+    * [Introduction for Users](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Users)
