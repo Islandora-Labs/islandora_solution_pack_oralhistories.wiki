@@ -1,5 +1,5 @@
 ## Islandora Solution Pack Oral Histories Documentation Table of Contents
-* [Overview] (https://github.com/digitalutsc/islandora_solution_pack_oralhistories/blob/7.x/README.md)
+* [Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/blob/7.x/README.md)
 * [Installation](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Installation)
 * Configuration
  * [Basic Indexing of transcript XML in Solr](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Configuration:--Basic-Indexing-of-transcript-XML-in-Solr)
