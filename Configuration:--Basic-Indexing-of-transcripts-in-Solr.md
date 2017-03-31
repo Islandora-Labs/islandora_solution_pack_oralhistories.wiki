@@ -12,6 +12,7 @@ When using transcript XML for transcripts, you must set up Solr appropriately.  
  ```
  <!-- begin: islandora_solution_pack_oralhistories setup -->
  <xsl:include href="/var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/islandora_transforms/or_transcript_solr.xslt"/>
+<xsl:include href="/var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/islandora_transforms/vtt_solr.xslt"/>
  <!-- end: islandora_solution_pack_oralhistories setup -->
  ```
 3. Edit `/usr/local/solr/collection1/conf/schema.xml` and add the following dynamicField at the end of the other dynamicField elements:
