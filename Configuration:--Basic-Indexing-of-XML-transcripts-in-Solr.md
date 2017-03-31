@@ -31,3 +31,5 @@ When using transcript XML for transcripts, you must set up Solr appropriately.  
  > sudo service tomcat7 stop
  > sudo service tomcat7 start
  ```
+
+Note that you will still need to configure the Islandora Solr module to search new indexed fields.
