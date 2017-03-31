@@ -8,7 +8,13 @@ Configuration of the Oral History Solution Pack includes [updating Solr to index
 
 ### Adopt non-bootstrap themes for use by the viewer
 
-https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Installation
+If you are using non bootstrap theme, then include
+        > (in islandora\_oralhistories.info)
+
+    -   stylesheets\[all\]\[\] = bootstrap/css/oh-bootstrap-all.css
+
+    -   scripts\[\] = bootstrap/js/bootstrap.min.js
+
 
 ### Administrator Documentation
 
