@@ -6,6 +6,10 @@ An overview of the Islandora Oral History Solution Pack can be found in the [rea
 
 Configuration of the Oral History Solution Pack includes [updating Solr to index XML transcript content](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Configuration:--Basic-Indexing-of-transcript-XML-in-Solr) and/or [updating Solr to index WebVTT transcript content](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Configuration:-Indexing-WebVTT-files). If you are having trouble updating your Solr index, you may wish to use the [Test Solr Response Helper Script](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Extras:-Test-Solr-Response-script) in the  ``extras/`` directory.
 
+### Adopt non-bootstrap themes for use by the viewer
+
+https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Installation
+
 ### Administrator Documentation
 
 [Introduction for Administrators](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Administrators)
