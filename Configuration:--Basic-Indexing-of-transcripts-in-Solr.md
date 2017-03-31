@@ -27,16 +27,15 @@ Whether you are using transcript XML or WebVTT for transcripts, you must set up 
 Locate the test below, and place this new test immediately above the following existing test:
 
  ```
-         <xsl:when test="@CONTROL_GROUP='M' and foxml:datastreamVersion[last() and not(starts-with(@MIMETYPE, 'image') or starts-with(@MIMETYPE, 'audio') or starts-with(@MIMETYPE, 'video') or @MIMETYPE = 'application/pdf')]">
-           <!-- TODO: should do something about mime type filtering
-             text/plain should use the getDatastreamText extension because document will only work for xml docs
-             xml files should use the document function
-             other mimetypes should not be being sent
-             will this let us not use the content variable? -->
-           <xsl:apply-templates select="foxml:datastreamVersion[last()]">
-             <xsl:with-param name="content" select="java:ca.discoverygarden.gsearch_extensions.XMLStringUtils.escapeForXML(normalize-space(exts:getDatastreamText($PID, $REPOSITORYNAME, @ID, $FEDORASOAP, $FEDORAUSER, $FEDORAPASS, $TRUSTSTOREPATH, $TRUSTSTOREPASS)))"/>
-           </xsl:apply-templates>
-       </xsl:choose>
+<xsl:when test="@CONTROL_GROUP='M' and foxml:datastreamVersion[last() and not(starts-with(@MIMETYPE, 'image') or starts-with(@MIMETYPE, 'audio') or starts-with(@MIMETYPE, 'video') or @MIMETYPE = 'application/pdf')]">
+<!-- TODO: should do something about mime type filtering text/plain should use the getDatastreamText extension because document will only work for xml docs xml files should use the document function other mimetypes should not be being sent will this let us not use the content variable? -->
+
+<xsl:apply-templates select="foxml:datastreamVersion[last()]">
+
+<xsl:with-param name="content" select="java:ca.discoverygarden.gsearch_extensions.XMLStringUtils.escapeForXML(normalize-space(exts:getDatastreamText($PID, $REPOSITORYNAME, @ID, $FEDORASOAP, $FEDORAUSER, $FEDORAPASS, $TRUSTSTOREPATH, $TRUSTSTOREPASS)))"/>
+
+</xsl:apply-templates>
+</xsl:choose>
 </xsl:when>
 
  ```
