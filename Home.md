@@ -1,12 +1,10 @@
-## Islandora Solution Pack Oral Histories Documentation
+## Islandora Oral History Solution Pack Documentation
 
-* [Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/blob/7.x/README.md)
-* [Installation](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Installation)
+An overview of the Islandora Oral History Solution Pack can be found in the [readme file of the repository](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/blob/7.x/README.md) including instructions for basic [installation](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Installation) of the module. 
 
 ### Configuration
 
- * [Basic Indexing of transcript XML in Solr (https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Configuration:--Basic-Indexing-of-transcript-XML-in-Solr)
- * [Basic indexing of WebVTT files](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Configuration:-Indexing-WebVTT-files)
+Configuration of the Oral History Solution Pack includes [updating Solr to index XML transcript content (https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Configuration:--Basic-Indexing-of-transcript-XML-in-Solr) and/or [updating Solr to index WebVTT transcript content (https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Configuration:-Indexing-WebVTT-files)
 
 ## Extras
 
