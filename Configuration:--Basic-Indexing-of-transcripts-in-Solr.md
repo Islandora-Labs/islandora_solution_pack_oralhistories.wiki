@@ -1,5 +1,4 @@
-Whether you aru using transcript XML or WebVTT for transcripts, you must set up Solr appropriately.  The following discussion provides steps for basic indexing of the transcripts in Solr and is meant as a guide. The example paths are based off of those found in the development VM created by [islandora_vagrant](https://github.com/Islandora-Labs/islandora_vagrant). Paths on your system may vary depending on your Islandora environment. As Islandora setups vary, please seek the assistance of your local system administrator and Solr expert.
-
+Whether you are using transcript XML or WebVTT for transcripts, you must set up Solr appropriately.  The following discussion provides steps for basic indexing of the transcripts in Solr and is meant as a guide. The example paths are based off of those found in the development VM created by [islandora_vagrant](https://github.com/Islandora-Labs/islandora_vagrant). Paths on your system may vary depending on your Islandora environment. As Islandora setups vary, please seek the assistance of your local system administrator and Solr expert.
 
 1. Copy the XSLT file `xsl/or_transcript_solr.xslt` provided with Islandora Solution Pack Oral Histories into the proper location:
 
@@ -51,7 +50,27 @@ after this, you can safely save and exit the file.
  <dynamicField name="or_*" type="text" indexed="true" stored="true" multiValued="true"/>
  <!-- end: islandora_solution_pack_oralhistories setup -->
  ```
-4. Restart tomcat
+
+5. Copy the XML below into a new file vtt_solr.xslt and place this file in the `islandora_transforms` directory located at 
+
+``/var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/islandora_transforms/``.  
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ORALHISTORIES TRANSCRIPT -->
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:foxml="info:fedora/fedora-system:def/foxml#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <xsl:template match="foxml:datastream[contains(@ID, 'INDEXMEDIATRACK') or contains(@ID, 'INDEXTRANSCRIPT')]/foxml:datastreamVersion[last()]" name="index_VTT">
+    <xsl:param name="prefix">vtt_</xsl:param>
+    <xsl:param name="content"/>    
+    <field>
+      <xsl:attribute name="name">
+        <xsl:value-of select="concat($prefix, 'content')"/>
+      </xsl:attribute>
+      <xsl:value-of select="$content"/>
+     </field>     
+  </xsl:template>
+</xsl:stylesheet>
+```
+6. Restart tomcat
 
  ```
  > sudo service tomcat7 stop
