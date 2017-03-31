@@ -24,7 +24,7 @@ Whether you are using transcript XML or WebVTT for transcripts, you must set up 
  <!-- end: islandora_solution_pack_oralhistories setup -->
  ```
 
-Place this test above the following test
+Locate the test below, and place this new test immediately above the following existing test:
 
  ```
          <xsl:when test="@CONTROL_GROUP='M' and foxml:datastreamVersion[last() and not(starts-with(@MIMETYPE, 'image') or starts-with(@MIMETYPE, 'audio') or starts-with(@MIMETYPE, 'video') or @MIMETYPE = 'application/pdf')]">
@@ -51,7 +51,7 @@ after this, you can safely save and exit the file.
  <!-- end: islandora_solution_pack_oralhistories setup -->
  ```
 
-5. Copy the XML below into a new file vtt_solr.xslt and place this file in the `islandora_transforms` directory located at 
+5. Copy the XML below into a new file `vtt_solr.xslt` and place this file in the `islandora_transforms` directory located at 
 
 ``/var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/islandora_transforms/``.  
 ```
