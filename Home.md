@@ -1,4 +1,5 @@
-## Islandora Solution Pack Oral Histories Documentation Table of Contents
+## Islandora Solution Pack Oral Histories Documentation
+
 * [Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/blob/7.x/README.md)
 * [Installation](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Installation)
 
