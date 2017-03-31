@@ -8,13 +8,14 @@ Configuration of the Oral History Solution Pack includes [updating Solr to index
 
 ### Administrator Documentation
 
-    * [Introduction for Administrators](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Administrators)
+[Introduction for Administrators](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Administrators)
 
-    * [Generating Transcripts](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Generating-Transcripts) 
+[Generating Transcripts](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Generating-Transcripts) 
 
-    * [Converting tab delimited/text files created in Transcription Software into XML](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Converting-tab-delimited-text-files-created-in-Transcription-Software-into-XML)
+[Converting tab delimited/text files created in Transcription Software into XML](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Converting-tab-delimited-text-files-created-in-Transcription-Software-into-XML)
 
-    * [Final Ingest Package](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Final-Ingest-Package)
+[Final Ingest Package](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Final-Ingest-Package)
 
 ### Front-End User Documentation
-    * [Introduction for Users](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Users)
+
+[Introduction for Users](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Users)
