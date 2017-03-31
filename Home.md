@@ -1,6 +1,6 @@
 ## Islandora Oral History Solution Pack Documentation
 
-An overview of the Islandora Oral History Solution Pack can be found in the [readme file of the repository](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/blob/7.x/README.md) including instructions for basic [installation](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Installation) of the module. 
+An overview of the Islandora Oral History Solution Pack can be found in the [readme file of the repository](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/blob/7.x/README.md). This documentation provides additional details relating to configuration and testing.
 
 ### Configure Solr
 
