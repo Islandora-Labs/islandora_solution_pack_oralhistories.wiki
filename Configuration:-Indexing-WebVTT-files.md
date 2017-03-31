@@ -27,8 +27,11 @@ The path to `foxmlToSolr.xslt` may vary depending on your deployment.  For testi
   </xsl:template>
 </xsl:stylesheet>
 ```
-4. Restart Acpahe Tomcat.
-    Depending on your deployment, the method for restarting Tomcat may vary.  When testing this module using isladora_vagrant, the following command will restart Tomcat:
-``>sudo service tomcat7 restart``
+4. Restart tomcat
 
-5. Configure Islandora Solr advanced search as appropriate.
+ ```
+ > sudo service tomcat7 stop
+ > sudo service tomcat7 start
+ ```
+
+Note that you will still need to configure the Islandora Solr module to search new indexed fields.
