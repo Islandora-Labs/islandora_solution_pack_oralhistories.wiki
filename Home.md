@@ -10,7 +10,7 @@ Configuration of the Oral History Solution Pack includes [updating Solr to index
 
 * **Solr** If you are having trouble indexing Oral Histories in Solr, you may wish to use the [Test Solr Response Helper Script](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Extras:-Test-Solr-Response-script) in the  ``extras/`` directory.
 
-* **Viewer** The module includes bootstrap files in ``oralhistories.info`` so that the Transcript UI viewer will work for non-bootstrap themes out of the box. However, if you are using a bootstrap theme and are experiencing trouble relating to version conflicts or some as of yet unforeseen issue, you can likely delete ``bootstrap/css/oh-bootstrap-all.css`` and ``bootstrap/js/bootstrap.min.js`` from the ``oralhistories.info`` file.
+* **Drupal Themes** The module includes bootstrap files in ``oralhistories.info`` so that the Transcript UI viewer will work for non-bootstrap themes out of the box. However, if you are using a bootstrap theme and are experiencing trouble relating to version conflicts or some as of yet unforeseen issue, you can likely delete ``bootstrap/css/oh-bootstrap-all.css`` and ``bootstrap/js/bootstrap.min.js`` from the ``oralhistories.info`` file.
 
 
 ### Administrator Documentation
