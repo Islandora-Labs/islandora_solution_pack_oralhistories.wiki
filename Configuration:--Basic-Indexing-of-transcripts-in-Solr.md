@@ -4,7 +4,8 @@ Whether you are using transcript XML or WebVTT for transcripts, you must set up 
 
  ```
   > cd /var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/islandora_transforms
-  > cp  /var/www/drupal/sites/all/modules/islandora_solution_pack_oralhistories/xsl/or_transcript_solr.xslt ./
+  > cp /var/www/drupal/sites/all/modules/islandora_solution_pack_oralhistories/xsl/or_transcript_solr.xslt ./
+  > cp /var/www/drupal/sites/all/modules/islandora_solution_pack_oralhistories/xsl/vtt_solr.xslt ./
  ```
 2. Edit `foxmlToSolr.xslt`, located in `/var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/`.  Add the following lines at the end of the other `<xsl:include/>` elements:
 
@@ -50,26 +51,7 @@ after this, you can safely save and exit the file.
  <!-- end: islandora_solution_pack_oralhistories setup -->
  ```
 
-5. Copy the XML below into a new file `vtt_solr.xslt` and place this file in the `islandora_transforms` directory located at 
-
-``/var/lib/tomcat7/webapps/fedoragsearch/WEB-INF/classes/fgsconfigFinal/index/FgsIndex/islandora_transforms/``.  
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- ORALHISTORIES TRANSCRIPT -->
-<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:foxml="info:fedora/fedora-system:def/foxml#" xmlns:dcterms="http://purl.org/dc/terms/">
-  <xsl:template match="foxml:datastream[contains(@ID, 'INDEXMEDIATRACK') or contains(@ID, 'INDEXTRANSCRIPT')]/foxml:datastreamVersion[last()]" name="index_VTT">
-    <xsl:param name="prefix">vtt_</xsl:param>
-    <xsl:param name="content"/>    
-    <field>
-      <xsl:attribute name="name">
-        <xsl:value-of select="concat($prefix, 'content')"/>
-      </xsl:attribute>
-      <xsl:value-of select="$content"/>
-     </field>     
-  </xsl:template>
-</xsl:stylesheet>
-```
-6. Restart tomcat
+5. Restart tomcat
 
  ```
  > sudo service tomcat7 stop
