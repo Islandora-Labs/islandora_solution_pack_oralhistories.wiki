@@ -26,7 +26,7 @@ Configuration of the Oral History Solution Pack includes [updating Solr to index
 #### Ingest workflows
 
 The following diagram depicts the two possible ingest methods of transcripts, using either xml or vtt format and the resulting functionality.
-![ingest workflows](https://user-images.githubusercontent.com/2915770/26939917-d924ba26-4c46-11e7-8191-2074a0907841.png)
+[![ingest workflows](https://user-images.githubusercontent.com/2915770/26939917-d924ba26-4c46-11e7-8191-2074a0907841.png)](https://user-images.githubusercontent.com/2915770/26939917-d924ba26-4c46-11e7-8191-2074a0907841.png)
 
 
 
