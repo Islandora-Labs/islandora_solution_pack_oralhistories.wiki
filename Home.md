@@ -23,6 +23,12 @@ Configuration of the Oral History Solution Pack includes [updating Solr to index
 
 [Final Ingest Package](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Final-Ingest-Package)
 
+#### Ingest workflows
+
+The following diagram depicts the two possible ingest methods of transcripts, using either xml or vtt format and the resulting functionality.
+
+
+
 ### Front-End User Documentation
 
 [Introduction for Users](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Users)
