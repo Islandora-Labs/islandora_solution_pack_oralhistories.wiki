@@ -2,6 +2,8 @@
 
 The following document describes the scope of the testing for this module.   These are tests designed to be performed by users and do not reflect the automated code-based testing that has been developed for the module. 
 
+Results from testing can be found in our [testing Github repository](https://github.com/digitalutsc/testing). A [spreadsheet](https://docs.google.com/spreadsheets/d/1ljg71DGi0cErYmHqOvwYZHGa8hMmZwQyLH0qHV43btQ/edit?usp=sharing) is available and open on Google Docs with the tests. 
+
 
 ## Scope
 
@@ -26,7 +28,7 @@ The following are roughly the steps and principles we follow to complete testing
 
 1. Download relevant VMs, modules, and browsers
 2. Update the Wiki with the versions of Themes, Browsers, and Islandora you are testing
-3. Copy the [testing spreadsheet]() and duplicate sheets for different Islandora versions. 
+3. Copy the [testing spreadsheet](https://docs.google.com/spreadsheets/d/1ljg71DGi0cErYmHqOvwYZHGa8hMmZwQyLH0qHV43btQ/edit?usp=sharing) and duplicate sheets for different Islandora versions. 
 
 6. Install the release to be tested and configure as per documentation. 
 7. Ingest test material
