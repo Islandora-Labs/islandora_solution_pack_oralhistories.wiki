@@ -4,7 +4,7 @@ An overview of the Islandora Oral History Solution Pack can be found in the [rea
 
 ### Configure Solr
 
-Configuration of the Oral History Solution Pack includes [updating Solr to index transcript content](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Configuration:--Basic-Indexing-of-transcripts-in-Solr).
+* Configuration of the Oral History Solution Pack includes [updating Solr to index transcript content](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Configuration:--Basic-Indexing-of-transcripts-in-Solr).
 
 ### Troubleshooting
 
@@ -15,13 +15,10 @@ Configuration of the Oral History Solution Pack includes [updating Solr to index
 
 ### Administrator Documentation
 
-[Introduction for Administrators](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Administrators)
-
-[Generating Transcripts](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Generating-Transcripts) 
-
-[Converting tab delimited/text files created in Transcription Software into XML](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Converting-tab-delimited-text-files-created-in-Transcription-Software-into-XML)
-
-[Final Ingest Package](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Final-Ingest-Package)
+* [Introduction for Administrators](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Administrators)
+* [Generating Transcripts](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Generating-Transcripts) 
+* [Converting tab delimited/text files created in Transcription Software into XML](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Converting-tab-delimited-text-files-created-in-Transcription-Software-into-XML)
+* [Final Ingest Package](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Final-Ingest-Package)
 
 #### Ingest behaviour for XML vs WEBVTT transcripts
 
@@ -31,8 +28,7 @@ The following diagram depicts the two possible ingest workflows of transcripts, 
 
 
 ### Front-End User Documentation
-
-[Introduction for Users](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Users)
+* [Introduction for Users](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Users)
 
 ### Testing
 * [How is this module tested?](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/How-is-this-module-tested%3F)
