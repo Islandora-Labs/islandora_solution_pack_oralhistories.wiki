@@ -33,3 +33,6 @@ The following diagram depicts the two possible ingest workflows of transcripts, 
 ### Front-End User Documentation
 
 [Introduction for Users](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Users)
+
+### Testing
+* [How is this module tested?](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/How-is-this-module-tested%3F)
