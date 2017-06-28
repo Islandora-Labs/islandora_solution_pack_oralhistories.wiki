@@ -17,32 +17,24 @@ Note that these instructions may not always be entirely up to date, and edits ar
 
 This software can be purchased with an academic or student discount. [*https://www.inqscribe.com/buy.html*](https://www.inqscribe.com/buy.html).
 
-#### Figure 1: A good transcript created in Inqscribe
+#### A good transcript created in Inqscribe
 ```
 [00:00:00.00] Daku Sherpa: The transcription text goes here on the
 same line. Never start a new line or a new paragraph. Always have a
 closing time stamp.[00:06:32.12]
-[00:06:32.12] Interviewer: More transcription goes here.
-[00:09:10.45]
-[00:09:10.45] No speaker: (Pause) Daku sips his drink.
-[00:20:11.15]
-[00:20:11.15] Interviewer: So did you ever end up going back there?
-[00:25:10.45]
+[00:06:32.12] Interviewer: More transcription goes here. [00:09:10.45]
+[00:09:10.45] No speaker: (Pause) Daku sips his drink. [00:20:11.15]
+[00:20:11.15] Interviewer: So did you ever end up going back there? [00:25:10.45]
 [00:27:11.15] Unknown: It's too cold there. [00:30:10.45]
 ```
 
 #### The Inqscribe Window
 
-Figure x shows the a sample view of a video and a transcript in the
-Inqscribe window.
-
 ![Inqscribe Image 2](https://cloud.githubusercontent.com/assets/2915770/24310655/2cce867e-10a7-11e7-86d7-87d4b7bd39e6.png)
 
 
 1.  The video play window
-
 2.  The buttons and tools used to start, stop and change the time in videos. You can choose a specific time through the timescale ruler. You are also able to use the slider to change the play rate making the video slower for transcription.
-
 3.  The window where you type the physical transcription. Properly formatted timestamps are blue. If the timestamp is not blue that shows there is an error in formatting.
 
 #### Steps for Creating a Transcript in Inqscribe
@@ -50,17 +42,11 @@ Inqscribe window.
 To create transcripts in Inqscribe:
 
 1.  Open the Inqscribe program.
-
 2.  Drag and drop the video file that you want to transcribe into the grey box located on the top left of the program that reads “Drag a media file into this window”. For video use only .mov or .mp4 files.
-
 3.  Before you begin to transcribe the video you must insert a timestamp. To do this go to Edit &gt; Insert Time (it will insert a timestamp in the format of \[hh:mm:ss.ss\]). You can also use the hotkey CMD + ; to insert the timestamp.
-
 4.  Type your transcribed text
-
 5.  Insert a timestamp at the end of the line of transcribed text by going to Edit &gt; Insert Time
-
 6.  Repeat on new line to continue transcription.
-
 7.  Optional: When recording the audio of multiple speakers you can create create snippets that insert the timestamp and speaker's name. This will also be useful to for inserted repeating block of text. To do this go to Edit &gt; Insert Snippet and a box titled “snippets” will appear. To add a new snippet to the list click the “edit…” button. To Insert a snippet into the transcript click the “insert…” button. The image of the snippet editor (figure x) can be seen below. Snippets are entered with the formula: {\$TIME} The text you want in the transcript. An example of a snippet that identifies the speaker is: {\$TIME} Speaker 1
 
 ![Inqscribe Snippets Image 10](https://cloud.githubusercontent.com/assets/2915770/24310686/4cc1f93e-10a7-11e7-8c5c-0a2ad621875e.png)
@@ -68,21 +54,15 @@ To create transcripts in Inqscribe:
 
 **Inqscribe transcription tips:**
 
--   Explore the different options offered by the program to make transcribing easier for you.
-
--   Changing the time in the timestamp is possible. As long as you maintain the correct format (Inqscribe highlights a valid timestamp in blue).
-
--   You can adjust play rate if you need to listen to a speaker carefully
+* Changing the time in the timestamp is possible. As long as you maintain the correct format (Inqscribe highlights a valid timestamp in blue).
+* You can adjust play rate if you need to listen to a speaker carefully
 
 #### Steps for exporting your Inqscribe transcript as a tab delimited file
 
-Once you have completed your transcript in Inqscribe you must export it
-as a Tab delimited file:
+Export your completed transcript as a **tab delimited file**
 
 1.  Save you work by going to file &gt; Save as. Save the interview transcript with the same filename as the Interview Video format and put it in the appropriate directory and file folder.
-
 2.  Go to File &gt; Export &gt; Tab-delimited text. The Export Settings box will open (see figure below)
-
 3.  Ensure that the “Export Out Points” and the “Export Speaker Names” boxes are checked. In addition ensure that the Speaker Name Delimiter box has a : )See below for example).
 
 ![Inqscribe Export Image 4](https://cloud.githubusercontent.com/assets/2915770/24310710/61630234-10a7-11e7-9eb8-35bfdeffaae7.png)
