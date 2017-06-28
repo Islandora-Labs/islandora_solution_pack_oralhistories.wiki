@@ -1,135 +1,14 @@
-Transcripts are produced in any application that will support the export
-of delimited text files containing the following elements:
+Transcripts can be produced in any application that can export delimited text files that can be manipulated to describe:
 
--   A legible timecode
+* A legible timecode
+* One or more speakers (optional)
+* Plain text
 
--   One or more speakers
+The Oral History module does not support transcripts with the following
 
--   Plain text
+* In-text markup (such as html styling)
+* Overlapping tiers
 
-The application does not currently support
-
--   In-text markup (such as html styling)
-
--   Overlapping tiers
-
-
-
-File structure and naming conventions for batch ingest
-------------------------------------------------------
-
-The Islandora Oral Histories solution pack only permits batch ingest of
-video files (not audio files) In order for files to be batch ingested,
-they must follow a strict directory structure and naming conventions as
-follows:
-
-**Through the interface:**
-
-**For Video Files**
-
-I. Video file (Allowed file types: mp4, mpv, m4v, avi, mkv)
-
-Ii. TRANSCRIPT.xml
-
-Iii. MODS.xml
-
-Iv. Thumbnail (Optional. Allowed file types: png, jpg)
-
-**For Audio Files**
-
-I. Audio file (Allowed file types: **wav mp3)**
-
-Ii. TRANSCRIPT.xml
-
-Iii. MODS.xml
-
-Iv. Thumbnail (Optional. Allowed file types: png, jpg)
-
-**Using the Fedora Video Ingesting Script:**
-
-**For Video Files**
-
-i. MOV video stitched original file
-
-ii. MP4 (derivative of the original file)
-
-iii. TRANSCRIPT.xml (optional)
-
-iv. MODS.xml (metadata)
-
-vi. TN.jpg (thumbnail)
-
-**For Audio Files**
-
-I. MP3, AIFF, WAV original file (it cannot be larger 1GB)
-
-ii. TRANSCRIPT.xml (optional)
-
-iii. MODS.xml
-
-iv. TN.jpg (thumbnail)
-
-> Notes:
-
--   Select a good thumbnail (you can screenshot your video, or your
-    > transcription software might provide you with an option to save
-    > a frame. For instance, in Inqscribe, go to File &gt; Save Current
-    > Frame as JPEG, Save the image in a folder for the interview you're
-    > working on.)
-
--   Dimensions of thumbnail 640 × 360
-
--   If your original video file isn’t an MOV file, transform it into a
-    > .mov file
-
-### File Naming Conventions
-
-All video and audio files should have the same name as the original
-video or audio file. Otherwise the files should be named:
-
--   TN.jpg - For the Thumbnail
-
--   TRANSCRIPT.xml - For the transcript
-
--   MODS.xml - For the Metadata
-
-### Directory structure for batch ingest
-
-> Create folders for each interview
-
-**For video files only**
-
-FOLDER\_FOR\_INGEST/
-
-> Interview\_01/
->
-> Interview\_01.mov
->
-> Interview\_01.mp4
->
-> TN.jpg
->
-> MODS.xml
->
-> Interview\_02/
->
-> Interview\_02.mov
->
-> Interview\_02.mp4
->
-> TN.jpg
->
-> MODS.xml
->
-> Interview\_03/
->
-> Interview\_03.mov
->
-> Interview\_03.mp4
->
-> TN.jpg
->
-> MODS.xml
 
 
 In this Section:
@@ -421,4 +300,226 @@ After transcription:
 -   Ignore side discussions and other external conversations unless you think the material is relevant to the interview.
 -   Some audio files will have a lot more interview material than what is captured in the video. This leftover audio will need to be transcribed at a later point in time but for now focus on transcribing the videos.
 -   In the case of multiple languages, if it’s possible to capture a language in romanized script, please do so
+
+
+What you need for the Ingest Final Package
+==========================================
+
+### In this Section:
+
+-   [*Create MODS metadata*](#create-mods-metadata)
+
+-   [*Ingest into Fedora*](#_r8p0qywqgjwh)
+
+### Create MODS metadata
+
+Create a table containing the metadata using google sheets
+
+Follow the steps below to create MODS metadata pertaining to the video
+file to be ingested into Islandora:
+
+1.  Go to the Google Sheet:
+    > [*https://docs.google.com/spreadsheets/d/16AyEKRdqaWWj9Yeo9prmvZiKNonDEJg9FI2hLF26ukE/edit?usp=sharing*](https://docs.google.com/spreadsheets/d/16AyEKRdqaWWj9Yeo9prmvZiKNonDEJg9FI2hLF26ukE/edit?usp=sharing).
+
+2.  Make sure to create a copy of the spreadsheet to work on for each
+    > metadata record created. To create a copy go to file&gt;create
+    > a copy.
+
+3.  Enter the appropriate metadata into the copy starting at line 2
+    > overwriting the cells containing descriptions. Delete all metadata
+    > in the following rows that do not pertain to your video or
+    > audio recording.
+
+4.  Save your file as a tab delimited format by going to File&gt;
+    > Download as &gt; Tab-separated Variables (TSV)
+
+### Convert Metadata table in MODS XML
+
+1.  Open OpenRefine
+
+2.  Click browse and select the metadata TSV file you are working with.
+    > Click next&gt; Create Project.
+
+3.  To begin the process of exporting the table to XML click
+    > Export&gt; Templating. The Templating Export box will appear.
+
+4.  Copy and paste the text below into your the Templating Export box.
+    > Ensure that you match the appropropriate text to the input box
+    > using the bold headers. Then click the Export button. Give file
+    > the appropriate name and place in the appropriate directory.
+
+**Prefix**
+
+```xml
+<mods xmlns="http://www.loc.gov/mods/v3" 
+xmlns:mods="http://www.loc.gov/mods/v3"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xmlns:xlink="http://www.w3.org/1999/xlink">
+```
+
+**Row Template (IMPORTANT: replace sound\_recording with videorecording
+if your oral history is a video)**
+
+```xml
+<titleInfo>
+	<title>{{cells["Title"].value}}</title>
+	<subTitle>{{cells["Subtitle"].value}}</subTitle>
+</titleInfo>
+<name type="personal">
+	<namePart>{{cells["Name"].value}}</namePart>
+	<role>
+		<roleTerm authority="marcrelator" type="text">{{cells["Role of Name"].value}}</roleTerm>
+	</role>
+</name>
+<name type="personal">
+	<namePart>{{cells["Name2"].value}}</namePart>
+	<role>
+		<roleTerm authority="marcrelator" type="text">{{cells["Role of Name 2"].value}}</roleTerm>
+	</role>
+</name>
+<typeOfResource></typeOfResource>
+<genre/>
+<originInfo>
+	<dateIssued>{{cells["Date"].value}}</dateIssued>
+	<publisher/>
+	<place>
+		<placeTerm authority="marccountry"/>
+	</place>
+	<place>
+		<placeTerm type="text"/>
+	</place>
+</originInfo>
+<language>
+	<languageTerm authority="iso639-2b" type="code">{{cells["Language1"].value}}</languageTerm>
+</language>
+<language>
+	<languageTerm authority="iso639-2b" type="code">{{cells["Language2"].value}}</languageTerm>
+</language>
+<language>
+	<languageTerm authority="iso639-2b" type="code">{{cells["Language3"].value}}</languageTerm>
+</language>
+<abstract>{{cells["Description"].value}}</abstract>
+<identifier/>
+<physicalDescription>
+	<form authority="marccategory">sound_recording</form>
+	<extent/>
+</physicalDescription>
+<note/>
+<subject>
+	<topic>{{cells["Topic1"].value}}</topic>
+	<topic>{{cells["Topic2"].value}}</topic>
+	<topic>{{cells["Topic3"].value}}</topic>
+	<topic>{{cells["Topic4"].value}}</topic>
+	<geographic/>
+	<temporal/>
+	<hierarchicalGeographic>
+		<continent>{{cells["Continent"].value}}</continent>
+		<country>{{cells["Country"].value}}</country>
+		<province>{{cells["Province"].value}}</province>
+		<region/>
+		<county/>
+		<city>{{cells["City"].value}}</city>
+		<citySection>{{cells["City Section"].value}}</citySection>
+	</hierarchicalGeographic>
+	<cartographics>
+		<coordinates>{{cells["Coordinates"].value}}</coordinates>
+	</cartographics>
+</subject>undefined</mods>
+```
+
+**Row Separator**
+
+none
+
+**For Suffix**
+
+```xml
+</mods>
+```
+
+**Final Result**
+
+```xml
+<mods
+	xmlns="http://www.loc.gov/mods/v3"
+	xmlns:mods="http://www.loc.gov/mods/v3"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:xlink="http://www.w3.org/1999/xlink">
+	<titleInfo>
+		<title>Title of Oral History</title>
+		<subTitle/>
+	</titleInfo>
+	<name type="personal">
+		<namePart>Kim Day</namePart>
+		<role>
+			<roleTerm authority="marcrelator" type="text">Speaker</roleTerm>
+		</role>
+	</name>
+	<typeOfResource>moving image</typeOfResource>
+	<genre/>
+	<originInfo>
+		<dateIssued>2001-05-21</dateIssued>
+		<publisher/>
+		<place>
+			<placeTerm authority="marccountry"/>
+		</place>
+		<place>
+			<placeTerm type="text"/>
+		</place>
+	</originInfo>
+	<language>
+		<languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+	</language>
+	<abstract>A description of the video goes here</abstract>
+	<identifier/>
+	<physicalDescription>
+		<form authority="marccategory">sound_recording</form>
+		<extent/>
+	</physicalDescription>
+	<note></note>
+	<subject>
+		<topic>cold</topic>
+		<geographic/>
+		<temporal/>
+		<hierarchicalGeographic>
+			<continent>North America</continent>
+			<country>Canada</country>
+			<province>Ontario</province>
+			<region/>
+			<county/>
+			<city>Toronto</city>
+			<citySection>Scarborough</citySection>
+		</hierarchicalGeographic>
+		<cartographics>
+			<coordinates>43.787098, -79.185808</coordinates>
+		</cartographics>
+		<topic>winter</topic>
+		<topic>city life</topic>
+	</subject>
+	<language/>
+	<name type="personal">
+		<namePart>Merle Haggard</namePart>
+		<role>
+			<roleTerm authority="marcrelator" type="text">Interviewer</roleTerm>
+		</role>
+	</name>
+	<language>
+		<languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+	</language>
+</mods>
+```
+
+Ingest into Fedora
+------------------
+
+[*https://github.com/digitalutsc/fedora\_video\_ingesting*](https://github.com/digitalutsc/fedora_video_ingesting)
+
+Ingest into Islandora through the interface - recommended file formats
+and sizes
+
+  **Document type**                               **Content types**   **Islandora accepted file formats**   **Size restrictions \***
+  ----------------------------------------------- ------------------- ------------------------------------- --------------------------
+  Oral history, digital storytelling, interview   audio recording     wav, mp3                              less than 200 mb
+                                                  video recording     ogg, mp4, mov, qt, m4v, avi, mkv      less than 200 mb
+
 
