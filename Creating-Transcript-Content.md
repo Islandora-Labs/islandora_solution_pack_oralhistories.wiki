@@ -1,24 +1,43 @@
-Transcripts can be produced in any application that can export delimited text files that can be manipulated to describe:
-
-* A legible timecode
-* One or more speakers (optional)
-* Plain text
-
-The Oral History module does not support transcripts with the following
+The Oral History module supports two types of transcript files on ingest, either WebVTT format, or a custom XML format. The Oral History module does not support transcripts with the following
 
 * In-text markup (such as html styling)
 * Overlapping tiers
 
-## Transcript Speakers
+## XML Format
 
-**IF ONLY ONE PERSON SPEAKS FOR THE ENTIRE INTERVIEW:** you do not have to add the [speaker] stamp. Just indicate the speaker at the beginning:
+## Overall XML structure of a transcript
+<cues>
+    <!-- If the entire transcript has one speaker only, use 'solespeaker' element.
+         Then skip 'speaker' element in 'cue' element level. But DO NOT use them in both places.
+         If 'solespeaker' element presents in the document, following 'speaker' elements will be ignored. -->
+    <solespeaker>One Speaker</solespeaker>
+    <cue>
+        <speaker>Different Speaker</speaker>
+        <!-- 'start' and 'end' elements are start time and end time in seconds for the cue. -->
+        <start>0.000</start>
+        <end>12.124</end>
+        <!-- 'transcript' and/or 'translation' are default content tiers of the cue.
+              Extra tier(s) can be added as long as they are listed in the configuration page.
+             'transcript' element is required if 'Enable captions/subtitles display' is configured to be true. -->
+        <transcript>This is the transcript text content.</transcript>
+        <translation>This is the annotation content.</translation>
+    </cue>
 
-### Example Speaker
-```
-Sole Speaker: Phuchung
-[00:00:00.00] I'm not that kind of person, no.[00:06:32.12]
-[00:06:32.12] Yes it's very easy to talk about that. [00:09:10.45]
-```
+    <!-- add more cues with above structure.-->
+
+</cues>
+
+
+
+
+
+
+## Recording speakers in the transcript
+
+* If only one person speaks throughout the interview, you do not have to add the stamp to each time cue. Just indicate the speaker at the beginning. For a sample XML transcript with a single tier and single speaker, [visit our testing repository](https://github.com/digitalutsc/testing/blob/master/OH%20testing%20objects/flyingfarmertranscriptsingletier.xml).
+
+* If multiple people speak throughout the interview, declare a speaker for each time cue. An example is provided, and the issue of speakers described in more detail [in the readme for the module](https://github.com/digitalutsc/islandora_solution_pack_oralhistories#transcript-file-formats). 
+
 ## Multi-tiered transcripts
 
 Tiers are additional layers of information that can be added to your transcript that aren’t transcribed information. This can include translations, transliterations, annotations, and so on.
