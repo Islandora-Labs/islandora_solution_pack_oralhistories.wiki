@@ -14,11 +14,11 @@ The Oral History module does not support transcripts with the following
 **IF ONLY ONE PERSON SPEAKS FOR THE ENTIRE INTERVIEW:** you do not have to add the [speaker] stamp. Just indicate the speaker at the beginning:
 
 ### Example Speaker
-
-> Sole Speaker: Phuchung
-> [00:00:00.00] I'm not that kind of person, no.[00:06:32.12]
-> [00:06:32.12] Yes it's very easy to talk about that. [00:09:10.45]
-
+```
+Sole Speaker: Phuchung
+[00:00:00.00] I'm not that kind of person, no.[00:06:32.12]
+[00:06:32.12] Yes it's very easy to talk about that. [00:09:10.45]
+```
 ## Multi-tiered transcripts
 
 Tiers are additional layers of information that can be added to your transcript that aren’t transcribed information. This can include translations, transliterations, annotations, and so on.
