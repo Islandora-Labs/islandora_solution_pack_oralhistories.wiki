@@ -89,6 +89,7 @@ names.
 
 ![Inqscribe Window Image 7](https://cloud.githubusercontent.com/assets/2915770/24310739/73d2cfd0-10a7-11e7-8d3e-57c2a2a8274c.png)
 
+[Back to Software Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Using-Third-Party-Applications-to-create-Ingest-Transcripts#software-for-producing-transcripts)
 
 ### Audacity Overview
 
@@ -117,7 +118,7 @@ names.
 9.  Export the transcript by going to File&gt; Export Labels. Save the file with same name as the original audio/video, but with the extension .txt.
 
 
-
+[Back to Software Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Using-Third-Party-Applications-to-create-Ingest-Transcripts#software-for-producing-transcripts)
 
 ### oTranscribe (BETA) Overview
 
@@ -141,12 +142,11 @@ names.
    "media-source":""
 }
 ```
+[Back to Software Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Using-Third-Party-Applications-to-create-Ingest-Transcripts#software-for-producing-transcripts)
 
 ## Transforming to the target ingest format
 
 
-What you need for the Ingest Final Package
-==========================================
 
 ### In this Section:
 
