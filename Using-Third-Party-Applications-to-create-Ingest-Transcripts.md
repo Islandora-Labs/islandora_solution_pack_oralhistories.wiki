@@ -3,6 +3,7 @@ Transcripts can be produced in any application that can export delimited text fi
 * A legible timecode
 * One or more speakers (optional)
 * Plain text
+
 ## Software for Producing Transcripts
 
 Note that these instructions may not always be entirely up to date, and edits are welcome. This reflects our experiences of using the following software to produce the XML transcript ingest format used by the Oral History module. In each case, the tool is used, and then a delimited file is exported and manipulated in [OpenRefine](http://openrefine.org/) to create the final ingest format. 
@@ -144,314 +145,10 @@ names.
 ```
 [Back to Software Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Using-Third-Party-Applications-to-create-Ingest-Transcripts#software-for-producing-transcripts)
 
-## Transforming to the target ingest format
+## Converting tab delimited/text files created in Transcription Software into XML
 
+The files created in transcription software must be converted into XML to make it possible for ingest into Islandora. Following these instructions will result in files named TRANSCRIPT.xml. It is based on the conversion of a tab delimited file created in Inqscribe. To do this, you will need a spreadsheet software (such as excel) and Open Refine [*http://openrefine.org/*](http://openrefine.org/)
 
-
-### In this Section:
-
--   [*Create MODS metadata*](#create-mods-metadata)
-
--   [*Ingest into Fedora*](#_r8p0qywqgjwh)
-
-### Create MODS metadata
-
-Create a table containing the metadata using google sheets
-
-Follow the steps below to create MODS metadata pertaining to the video
-file to be ingested into Islandora:
-
-1.  Go to the Google Sheet:
-    > [*https://docs.google.com/spreadsheets/d/16AyEKRdqaWWj9Yeo9prmvZiKNonDEJg9FI2hLF26ukE/edit?usp=sharing*](https://docs.google.com/spreadsheets/d/16AyEKRdqaWWj9Yeo9prmvZiKNonDEJg9FI2hLF26ukE/edit?usp=sharing).
-
-2.  Make sure to create a copy of the spreadsheet to work on for each
-    > metadata record created. To create a copy go to file&gt;create
-    > a copy.
-
-3.  Enter the appropriate metadata into the copy starting at line 2
-    > overwriting the cells containing descriptions. Delete all metadata
-    > in the following rows that do not pertain to your video or
-    > audio recording.
-
-4.  Save your file as a tab delimited format by going to File&gt;
-    > Download as &gt; Tab-separated Variables (TSV)
-
-### Convert Metadata table in MODS XML
-
-1.  Open OpenRefine
-
-2.  Click browse and select the metadata TSV file you are working with.
-    > Click next&gt; Create Project.
-
-3.  To begin the process of exporting the table to XML click
-    > Export&gt; Templating. The Templating Export box will appear.
-
-4.  Copy and paste the text below into your the Templating Export box.
-    > Ensure that you match the appropropriate text to the input box
-    > using the bold headers. Then click the Export button. Give file
-    > the appropriate name and place in the appropriate directory.
-
-**Prefix**
-
-```xml
-<mods xmlns="http://www.loc.gov/mods/v3" 
-xmlns:mods="http://www.loc.gov/mods/v3"
-xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-xmlns:xlink="http://www.w3.org/1999/xlink">
-```
-
-**Row Template (IMPORTANT: replace sound\_recording with videorecording
-if your oral history is a video)**
-
-```xml
-<titleInfo>
-	<title>{{cells["Title"].value}}</title>
-	<subTitle>{{cells["Subtitle"].value}}</subTitle>
-</titleInfo>
-<name type="personal">
-	<namePart>{{cells["Name"].value}}</namePart>
-	<role>
-		<roleTerm authority="marcrelator" type="text">{{cells["Role of Name"].value}}</roleTerm>
-	</role>
-</name>
-<name type="personal">
-	<namePart>{{cells["Name2"].value}}</namePart>
-	<role>
-		<roleTerm authority="marcrelator" type="text">{{cells["Role of Name 2"].value}}</roleTerm>
-	</role>
-</name>
-<typeOfResource></typeOfResource>
-<genre/>
-<originInfo>
-	<dateIssued>{{cells["Date"].value}}</dateIssued>
-	<publisher/>
-	<place>
-		<placeTerm authority="marccountry"/>
-	</place>
-	<place>
-		<placeTerm type="text"/>
-	</place>
-</originInfo>
-<language>
-	<languageTerm authority="iso639-2b" type="code">{{cells["Language1"].value}}</languageTerm>
-</language>
-<language>
-	<languageTerm authority="iso639-2b" type="code">{{cells["Language2"].value}}</languageTerm>
-</language>
-<language>
-	<languageTerm authority="iso639-2b" type="code">{{cells["Language3"].value}}</languageTerm>
-</language>
-<abstract>{{cells["Description"].value}}</abstract>
-<identifier/>
-<physicalDescription>
-	<form authority="marccategory">sound_recording</form>
-	<extent/>
-</physicalDescription>
-<note/>
-<subject>
-	<topic>{{cells["Topic1"].value}}</topic>
-	<topic>{{cells["Topic2"].value}}</topic>
-	<topic>{{cells["Topic3"].value}}</topic>
-	<topic>{{cells["Topic4"].value}}</topic>
-	<geographic/>
-	<temporal/>
-	<hierarchicalGeographic>
-		<continent>{{cells["Continent"].value}}</continent>
-		<country>{{cells["Country"].value}}</country>
-		<province>{{cells["Province"].value}}</province>
-		<region/>
-		<county/>
-		<city>{{cells["City"].value}}</city>
-		<citySection>{{cells["City Section"].value}}</citySection>
-	</hierarchicalGeographic>
-	<cartographics>
-		<coordinates>{{cells["Coordinates"].value}}</coordinates>
-	</cartographics>
-</subject>undefined</mods>
-```
-
-**Row Separator**
-
-none
-
-**For Suffix**
-
-```xml
-</mods>
-```
-
-**Final Result**
-
-```xml
-<mods
-	xmlns="http://www.loc.gov/mods/v3"
-	xmlns:mods="http://www.loc.gov/mods/v3"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xmlns:xlink="http://www.w3.org/1999/xlink">
-	<titleInfo>
-		<title>Title of Oral History</title>
-		<subTitle/>
-	</titleInfo>
-	<name type="personal">
-		<namePart>Kim Day</namePart>
-		<role>
-			<roleTerm authority="marcrelator" type="text">Speaker</roleTerm>
-		</role>
-	</name>
-	<typeOfResource>moving image</typeOfResource>
-	<genre/>
-	<originInfo>
-		<dateIssued>2001-05-21</dateIssued>
-		<publisher/>
-		<place>
-			<placeTerm authority="marccountry"/>
-		</place>
-		<place>
-			<placeTerm type="text"/>
-		</place>
-	</originInfo>
-	<language>
-		<languageTerm authority="iso639-2b" type="code">fre</languageTerm>
-	</language>
-	<abstract>A description of the video goes here</abstract>
-	<identifier/>
-	<physicalDescription>
-		<form authority="marccategory">sound_recording</form>
-		<extent/>
-	</physicalDescription>
-	<note></note>
-	<subject>
-		<topic>cold</topic>
-		<geographic/>
-		<temporal/>
-		<hierarchicalGeographic>
-			<continent>North America</continent>
-			<country>Canada</country>
-			<province>Ontario</province>
-			<region/>
-			<county/>
-			<city>Toronto</city>
-			<citySection>Scarborough</citySection>
-		</hierarchicalGeographic>
-		<cartographics>
-			<coordinates>43.787098, -79.185808</coordinates>
-		</cartographics>
-		<topic>winter</topic>
-		<topic>city life</topic>
-	</subject>
-	<language/>
-	<name type="personal">
-		<namePart>Merle Haggard</namePart>
-		<role>
-			<roleTerm authority="marcrelator" type="text">Interviewer</roleTerm>
-		</role>
-	</name>
-	<language>
-		<languageTerm authority="iso639-2b" type="code">eng</languageTerm>
-	</language>
-</mods>
-```
-
-Ingest into Fedora
-------------------
-
-[*https://github.com/digitalutsc/fedora\_video\_ingesting*](https://github.com/digitalutsc/fedora_video_ingesting)
-
-Ingest into Islandora through the interface - recommended file formats
-and sizes
-
-  **Document type**                               **Content types**   **Islandora accepted file formats**   **Size restrictions \***
-  ----------------------------------------------- ------------------- ------------------------------------- --------------------------
-  Oral history, digital storytelling, interview   audio recording     wav, mp3                              less than 200 mb
-                                                  video recording     ogg, mp4, mov, qt, m4v, avi, mkv      less than 200 mb
-
-
-### Converting tab delimited/text files created in Transcription Software into XML
-
-The files created in transcription software must be converted into XML
-to make it possible for ingest into Islandora. The resulting file will
-be named TRANSCRIPT.xml.
-
-**Parts of this Section:**
-
--   [***Simple XML Transcript Template***](#simple-transcript-xml-template)
-
--   [***Converting a Tab Delimited File Created in Inqscribe into XML***](#converting-a-tab-delimited-file-created-in-inqscibe-into-xml)
-
-    -   [***Tools***](#tools)
-
-    -   [***Converting the timestamps to seconds in Excel***](#converting-the-timestamps-to-seconds-in-excel)
-
-    -   [***Steps to create XML from Inqscribe Tab Delimited File Using Open Refine***](#steps-to-create-xml-from-inqscribe-tab-delimited-file-using-open-refine)
-
--   **Optional: Validating transcripts using Oxygen XML Editor**
-
--   [***Converting a Tab Delimited File created in Audacity into XML***](#converting-a-tab-delimited-file-created-in-audacity-into-xml)
-
-#### Simple Transcript XML Template
-
-**The elements:**
-
--   cues
-
-    -   cue
-
-        -   speaker or solespeaker
-
-        -   Start
-
-        -   end
-
-**Tiers (optional):**
-
--   Transcript
-
--   Translation
-
--   Annotation
-
-Tiers are the additional pieces of information that you want to
-associate with a start and end time and speaker in a transcript. Your
-oral history might have transcriptions only, so you would then add the
-&lt;transcript&gt; element into your TRANSCRIPT.xml. They might have
-transcriptions and translations in which case you would add both the
-&lt;transcript&gt; and &lt;translation&gt; element into your
-TRANSCRIPT.xml. If a tier exists in the transcript, they always need to
-appear in every cue and they always need to be in the same order.
-
-If an oral history only has one speaker for the entire clip use only
-solespeaker. If there are multiple speakers, use the speaker element.
-Solespeaker and speaker should never appear together in the same
-transcript.
-
-**Example**
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<cues>
-	<!-- If the entire transcript has one speaker only, use 'solespeaker' element. Then skip 'speaker' element in 'cue' element level. But DO NOT use them in both places. If 'solespeaker' element presents in the document, following 'speaker' elements will be ignored. -->
-	<solespeaker>One Speaker</solespeaker>
-	<cue>
-		<speaker>Different Speaker</speaker>
-		<!-- 'start' and 'end' elements are start time and end time in seconds for the cue. -->
-		<start>0.000</start>
-		<end>12.124</end>
-		<!-- 'transcript' and/or 'annotation' are default content tiers of the cue. Extra tier(s) can be added as long as they are listed in the configuration page. 'transcript' element is required if 'Enable captions/subtitles display' is configured to be true. -->
-		<transcript>This is the transcript text content.</transcript>
-		<annotation>This is the annotation content.</annotation>
-	</cue>
-	<!-- add more cues with above structure.-->
-</cues>
-```
-
-### Converting a Tab Delimited File created in Inqscibe into XML
-
-#### Tools
-
-There are two tools needed for this conversion
-
-Excel
-
-OpenRefine [*http://openrefine.org/*](http://openrefine.org/)
 
 [*http://digitalscholarship.utsc.utoronto.ca/projects/content/blogs/converting-spreadsheets-modsxml-using-open-refine*](http://digitalscholarship.utsc.utoronto.ca/projects/content/blogs/converting-spreadsheets-modsxml-using-open-refine)
 
@@ -693,6 +390,210 @@ none
 
 
 
+
+
+
+
+
+Note that this process can also be used to automate the creation of MODS metadata. A description of a workflow for producing MODS metadata from spreadsheets is provided below.
+
+### Create MODS metadata
+
+Create a table containing the metadata using google sheets
+
+Follow the steps below to create MODS metadata pertaining to the video
+file to be ingested into Islandora:
+
+1.  Go to the Google Sheet:
+    > [*https://docs.google.com/spreadsheets/d/16AyEKRdqaWWj9Yeo9prmvZiKNonDEJg9FI2hLF26ukE/edit?usp=sharing*](https://docs.google.com/spreadsheets/d/16AyEKRdqaWWj9Yeo9prmvZiKNonDEJg9FI2hLF26ukE/edit?usp=sharing).
+
+2.  Make sure to create a copy of the spreadsheet to work on for each
+    > metadata record created. To create a copy go to file&gt;create
+    > a copy.
+
+3.  Enter the appropriate metadata into the copy starting at line 2
+    > overwriting the cells containing descriptions. Delete all metadata
+    > in the following rows that do not pertain to your video or
+    > audio recording.
+
+4.  Save your file as a tab delimited format by going to File&gt;
+    > Download as &gt; Tab-separated Variables (TSV)
+
+### Convert Metadata table in MODS XML
+
+1.  Open OpenRefine
+
+2.  Click browse and select the metadata TSV file you are working with.
+    > Click next&gt; Create Project.
+
+3.  To begin the process of exporting the table to XML click
+    > Export&gt; Templating. The Templating Export box will appear.
+
+4.  Copy and paste the text below into your the Templating Export box.
+    > Ensure that you match the appropropriate text to the input box
+    > using the bold headers. Then click the Export button. Give file
+    > the appropriate name and place in the appropriate directory.
+
+**Prefix**
+
+```xml
+<mods xmlns="http://www.loc.gov/mods/v3" 
+xmlns:mods="http://www.loc.gov/mods/v3"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xmlns:xlink="http://www.w3.org/1999/xlink">
+```
+
+**Row Template (IMPORTANT: replace sound\_recording with videorecording
+if your oral history is a video)**
+
+```xml
+<titleInfo>
+	<title>{{cells["Title"].value}}</title>
+	<subTitle>{{cells["Subtitle"].value}}</subTitle>
+</titleInfo>
+<name type="personal">
+	<namePart>{{cells["Name"].value}}</namePart>
+	<role>
+		<roleTerm authority="marcrelator" type="text">{{cells["Role of Name"].value}}</roleTerm>
+	</role>
+</name>
+<name type="personal">
+	<namePart>{{cells["Name2"].value}}</namePart>
+	<role>
+		<roleTerm authority="marcrelator" type="text">{{cells["Role of Name 2"].value}}</roleTerm>
+	</role>
+</name>
+<typeOfResource></typeOfResource>
+<genre/>
+<originInfo>
+	<dateIssued>{{cells["Date"].value}}</dateIssued>
+	<publisher/>
+	<place>
+		<placeTerm authority="marccountry"/>
+	</place>
+	<place>
+		<placeTerm type="text"/>
+	</place>
+</originInfo>
+<language>
+	<languageTerm authority="iso639-2b" type="code">{{cells["Language1"].value}}</languageTerm>
+</language>
+<language>
+	<languageTerm authority="iso639-2b" type="code">{{cells["Language2"].value}}</languageTerm>
+</language>
+<language>
+	<languageTerm authority="iso639-2b" type="code">{{cells["Language3"].value}}</languageTerm>
+</language>
+<abstract>{{cells["Description"].value}}</abstract>
+<identifier/>
+<physicalDescription>
+	<form authority="marccategory">sound_recording</form>
+	<extent/>
+</physicalDescription>
+<note/>
+<subject>
+	<topic>{{cells["Topic1"].value}}</topic>
+	<topic>{{cells["Topic2"].value}}</topic>
+	<topic>{{cells["Topic3"].value}}</topic>
+	<topic>{{cells["Topic4"].value}}</topic>
+	<geographic/>
+	<temporal/>
+	<hierarchicalGeographic>
+		<continent>{{cells["Continent"].value}}</continent>
+		<country>{{cells["Country"].value}}</country>
+		<province>{{cells["Province"].value}}</province>
+		<region/>
+		<county/>
+		<city>{{cells["City"].value}}</city>
+		<citySection>{{cells["City Section"].value}}</citySection>
+	</hierarchicalGeographic>
+	<cartographics>
+		<coordinates>{{cells["Coordinates"].value}}</coordinates>
+	</cartographics>
+</subject>undefined</mods>
+```
+
+**Row Separator**
+
+none
+
+**For Suffix**
+
+```xml
+</mods>
+```
+
+**Final Result**
+
+```xml
+<mods
+	xmlns="http://www.loc.gov/mods/v3"
+	xmlns:mods="http://www.loc.gov/mods/v3"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:xlink="http://www.w3.org/1999/xlink">
+	<titleInfo>
+		<title>Title of Oral History</title>
+		<subTitle/>
+	</titleInfo>
+	<name type="personal">
+		<namePart>Kim Day</namePart>
+		<role>
+			<roleTerm authority="marcrelator" type="text">Speaker</roleTerm>
+		</role>
+	</name>
+	<typeOfResource>moving image</typeOfResource>
+	<genre/>
+	<originInfo>
+		<dateIssued>2001-05-21</dateIssued>
+		<publisher/>
+		<place>
+			<placeTerm authority="marccountry"/>
+		</place>
+		<place>
+			<placeTerm type="text"/>
+		</place>
+	</originInfo>
+	<language>
+		<languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+	</language>
+	<abstract>A description of the video goes here</abstract>
+	<identifier/>
+	<physicalDescription>
+		<form authority="marccategory">sound_recording</form>
+		<extent/>
+	</physicalDescription>
+	<note></note>
+	<subject>
+		<topic>cold</topic>
+		<geographic/>
+		<temporal/>
+		<hierarchicalGeographic>
+			<continent>North America</continent>
+			<country>Canada</country>
+			<province>Ontario</province>
+			<region/>
+			<county/>
+			<city>Toronto</city>
+			<citySection>Scarborough</citySection>
+		</hierarchicalGeographic>
+		<cartographics>
+			<coordinates>43.787098, -79.185808</coordinates>
+		</cartographics>
+		<topic>winter</topic>
+		<topic>city life</topic>
+	</subject>
+	<language/>
+	<name type="personal">
+		<namePart>Merle Haggard</namePart>
+		<role>
+			<roleTerm authority="marcrelator" type="text">Interviewer</roleTerm>
+		</role>
+	</name>
+	<language>
+		<languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+	</language>
+</mods>
+```
 
 
 
