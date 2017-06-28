@@ -9,60 +9,16 @@ The Oral History module does not support transcripts with the following
 * In-text markup (such as html styling)
 * Overlapping tiers
 
+### Software for Producing Transcripts
 
-
-In this Section:
-
--   [***Choosing your software***](#choosing-your-software)
-
-    -   [***Inqscribe***](#inqscribe)
-
-    -   [***Audacity***](#_7vt2rn84sare)
-
-    -   [***Youtube***](#youtube)
-
-    -   [***oTranscribe***](#otranscribe-beta)
-
--   [***Transcription Best Practices***](#_sct1duoexw5d)
-
--   [***Transcribing with Inqscribe***](#transcribing-with-inqscribe)
-
--   [***Creating a Transcript in > Audacity***](#creating-transcripts-with-audacity)
-
-### Choosing your software
-
-This documentation covers the process of creating transcripts produced in Inqscribe, or in the Open Source Audacity. Other available tools for creating transcripts are YouTube and oTranscribe.
+Note that these instructions may not always be entirely up to date, and edits are welcome. This reflects our experiences of using the following software to produce transcripts. 
 
 #### Inqscribe
 
-With the software of choice, create transcripts to videos. At UTSC, we use Inqscribe which can be purchased with an academic or student discount. [*https://www.inqscribe.com/buy.html*](https://www.inqscribe.com/buy.html).
+This software can be purchased with an academic or student discount. [*https://www.inqscribe.com/buy.html*](https://www.inqscribe.com/buy.html).
 
-#### Audacity
-
-Audacity is an open audio editing and recording program. Transcribing is possible in this program. You can transcribe the audio files as well as the audio from a video file (MOV/ MP4), but you will not be able to view the video in the process. This is a drawback if you believe there are important actions that need to be expressed in the text. Audacity is the top transcription choice of the DSU, if the paid for software Inqscribe is unavailable i.e. a classroom setting.
-
-#### YouTube
-
-YouTube allows transcripts to be created for uploaded videos. The transcripts can be downloaded as .srt, .vtt and sbv files. As YouTube does not export transcripts as delimited files there is an added intermediate step of converting the file in OpenRefine. These can then be processed in openrefine to produce XML files.
-
-#### oTranscribe (BETA)
-
-oTranscribe allows for the transcribing of recorded interviews. There is a [*web based*](http://otranscribe.com/) tool and a [*downloadable tool*](https://github.com/oTranscribe/oTranscribe). The downloadable tool takes some setup.
-
-
-### Creating Transcripts with Inqscribe
-
-Figure (1) shows the example of a good transcript created through
-Inqscribe. Best practices include:
-
--   Each line of transcription begins and is closed with a time stamp. In between these two timestamps the enter key is not used.
-
--   Only use the enter key to begin a new line of transcript
-
--   Each line of transcript lists the speaker followed by : ex. Speaker1: (Unless there is a sole speaker in the interview. See the [*Recording Speakers*](#recording-speakers) section for more information)
-
-Figure 1: A good transcription in Inqscribe
-
+#### Figure 1: A good transcript created in Inqscribe
+```
 [00:00:00.00] Daku Sherpa: The transcription text goes here on the
 same line. Never start a new line or a new paragraph. Always have a
 closing time stamp.[00:06:32.12]
@@ -73,6 +29,7 @@ closing time stamp.[00:06:32.12]
 [00:20:11.15] Interviewer: So did you ever end up going back there?
 [00:25:10.45]
 [00:27:11.15] Unknown: It's too cold there. [00:30:10.45]
+```
 
 #### The Inqscribe Window
 
@@ -139,6 +96,23 @@ feature helps the transciber keep track of all the possible speaker
 names.
 
 ![Inqscribe Window Image 7](https://cloud.githubusercontent.com/assets/2915770/24310739/73d2cfd0-10a7-11e7-8d3e-57c2a2a8274c.png)
+
+
+#### Audacity
+
+Audacity is an open audio editing and recording program. Transcribing is possible in this program. You can transcribe the audio files as well as the audio from a video file (MOV/ MP4), but you will not be able to view the video in the process. This is a drawback if you believe there are important actions that need to be expressed in the text. 
+
+#### YouTube
+
+YouTube allows transcripts to be created for uploaded videos. The transcripts can be downloaded as .srt, .vtt and sbv files. As YouTube does not export transcripts as delimited files there is an added intermediate step of converting the file in OpenRefine. These can then be processed in openrefine to produce XML files.
+
+#### oTranscribe (BETA)
+
+oTranscribe allows for the transcribing of recorded interviews. There is a [*web based*](http://otranscribe.com/) tool and a [*downloadable tool*](https://github.com/oTranscribe/oTranscribe). The downloadable tool takes some setup.
+
+
+
+
 
 ### Creating Transcripts with Audacity
 
