@@ -9,7 +9,9 @@ Note that these instructions may not always be entirely up to date, and edits ar
 
 ### Inqscribe
 
-This software can be purchased with an academic or student discount. [*https://www.inqscribe.com/buy.html*](https://www.inqscribe.com/buy.html). 
+This software can be purchased with an academic or student discount. [https://www.inqscribe.com/buy.html](https://www.inqscribe.com/buy.html). Jump to Inqscribe Overview
+
+### Inqscribe Overview
 
 #### A good transcript created in Inqscribe
 ```
