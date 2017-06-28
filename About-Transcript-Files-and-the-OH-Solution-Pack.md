@@ -40,7 +40,7 @@ In the XML transcript, the structure is as follows
 
 * If only one person speaks throughout the interview, you do not have to add the stamp to each time cue. Just indicate the speaker at the beginning. For a sample XML transcript with a single tier and single speaker, [visit our testing repository](https://github.com/digitalutsc/testing/blob/master/OH%20testing%20objects/flyingfarmertranscriptsingletier.xml).
 
-* If multiple people speak throughout the interview, declare a speaker for each time cue. An example is provided, and the issue of speakers described in more detail [in the readme for the module](https://github.com/digitalutsc/islandora_solution_pack_oralhistories#transcript-file-formats). 
+* If multiple people speak throughout the interview, declare a speaker for each time cue. An example is provided, and the issue of speakers described in more detail in the example above. For a sample XML transcript with multiple tiers and speakers, [visit our testing repository](https://github.com/digitalutsc/testing/blob/master/OH%20testing%20objects/flyingfarmertranscriptsmultispeakermultitier.xml)
 
 ### Multi-tiered transcripts
 
