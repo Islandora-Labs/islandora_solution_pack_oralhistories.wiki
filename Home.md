@@ -14,7 +14,7 @@ After installing the required modules, Solr must be modified so that transcripts
 
 * [Administrative Settings](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Administrative-Settings)
 * [Introduction for Administrators](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Administrators)
-* [Generating Transcripts](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Generating-Transcripts) 
+* [Creating Transcript Content](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Creating-Transcript-Content) 
 * [Converting tab delimited/text files created in Transcription Software into XML](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Converting-tab-delimited-text-files-created-in-Transcription-Software-into-XML)
 * [Final Ingest Package](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Final-Ingest-Package)
 
