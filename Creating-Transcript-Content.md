@@ -38,9 +38,6 @@ closing time stamp.[00:06:32.12]
 3.  The window where you type the physical transcription. Properly formatted timestamps are blue. If the timestamp is not blue that shows there is an error in formatting.
 
 #### Steps for Creating a Transcript in Inqscribe
-
-To create transcripts in Inqscribe:
-
 1.  Open the Inqscribe program.
 2.  Drag and drop the video file that you want to transcribe into the grey box located on the top left of the program that reads “Drag a media file into this window”. For video use only .mov or .mp4 files.
 3.  Before you begin to transcribe the video you must insert a timestamp. To do this go to Edit &gt; Insert Time (it will insert a timestamp in the format of \[hh:mm:ss.ss\]). You can also use the hotkey CMD + ; to insert the timestamp.
