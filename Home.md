@@ -10,7 +10,7 @@ After installing the required modules, Solr must be modified so that transcripts
 * [Indexing transcript content in Solr](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Configuration:--Basic-Indexing-of-transcripts-in-Solr).
 * If you are having trouble indexing Oral Histories in Solr, you may wish to use the [Test Solr Response Helper Script](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Extras:-Test-Solr-Response-script) in the  ``extras/`` directory.
 
-### Administrator Documentation
+### Module Administration
 
 * [Introduction for Administrators](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Administrators)
 * [Generating Transcripts](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Generating-Transcripts) 
