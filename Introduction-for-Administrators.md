@@ -1,14 +1,7 @@
 ### Introduction for Administrators
 
-The Oral History Solution Pack is a set of applications developed by the
-Library’s Digital Scholarship Unit with early support from the
-Scarborough Oral Histories Project (PI Chris Berkowitz) at the
-University of Toronto Scarborough. The software leverages the existing
-Video and Audio solution packs to create derivatives from source files,
-and provides the ability to append a transcript and closed captioning
-file that is then exposed in a video.js based player. Transcripts can
-contain multiple tiers corresponding to languages, speakers,
-annotations, etc.
+The Oral History Solution Pack is developed by the UTSC Library's Digital Scholarship Unit with early support from the
+Scarborough Oral Histories Project (PI Chris Berkowitz) at the University of Toronto Scarborough. The software leverages the existing Video and Audio solution packs to create derivatives from source files, and provides the ability to append a transcript and closed captioning file that is then exposed in a video.js based player. Transcripts can contain multiple tiers corresponding to different languages and speakers. The module is designed to acommodate any time-encoded description of a video or audio file. 
 
 Transcripts are produced in any application that will support the export
 of delimited text files containing the following elements:
