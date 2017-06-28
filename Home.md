@@ -36,3 +36,5 @@ These pages may be useful for some.
 
 * [How is this module tested?](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/How-is-this-module-tested%3F)
 * [WebVTT Validator](https://github.com/annevk/webvtt) - Useful tool to validate your mediatrack files.  A [demo](https://quuz.org/webvtt/) is also available. Note: Validator may or may not be up to date with current WebVTT specification.
+* [Code4Lib Article](http://journal.code4lib.org/articles/12176)
+* [IslandoraCon Presentation](https://tspace.library.utoronto.ca/handle/1807/76733)
