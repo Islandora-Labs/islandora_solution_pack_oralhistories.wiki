@@ -20,6 +20,7 @@ After installing the required modules, Solr must be modified so that transcripts
 * [Supported Audio and Video File Formats](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Supported-Audio-and-Video-File-Formats)
 * [Creating Transcript Content](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Creating-Transcript-Content) 
 * [Converting tab delimited/text files created in Transcription Software into XML](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Converting-tab-delimited-text-files-created-in-Transcription-Software-into-XML)
+* [Ingest Package]
 
 
 ### Theming the Player
