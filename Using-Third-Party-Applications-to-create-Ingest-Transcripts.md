@@ -5,7 +5,7 @@ Transcripts can be produced in any application that can export delimited text fi
 * Plain text
 ## Software for Producing Transcripts
 
-Note that these instructions may not always be entirely up to date, and edits are welcome. This reflects our experiences of using the following software to produce transcripts. 
+Note that these instructions may not always be entirely up to date, and edits are welcome. This reflects our experiences of using the following software to produce the XML transcript ingest format used by the Oral History module. In each case, the tool is used, and then a delimited file is exported and manipulated in [OpenRefine](http://openrefine.org/) to create the final ingest format. 
 
 ### Inqscribe
 
