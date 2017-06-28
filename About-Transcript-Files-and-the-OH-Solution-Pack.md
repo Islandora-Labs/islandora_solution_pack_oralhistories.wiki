@@ -6,7 +6,7 @@ The Oral History module supports two types of transcript files on ingest. The di
 The Oral History module does not support transcripts with the following
 
 * In-text markup (such as html styling)
-* Overlapping tiers
+* Overlapping tiers and timecodes
 
 ## Custom XML Format
 
@@ -53,4 +53,4 @@ Unlike the custom XML format utilized by the module, [WebVTT is developed by the
 * sampletranscript_en.vtt
 * sampletranscript_fr.vtt
 
-These language codes will appear in the Closed Captioning portion of the Oral History viewer after they are ingested, provided that the language code has been identified in the administrative interface. However, only one WebVTT will be parsed and for display beneath the viewer and crosswalked for Solr indexing. This means that the WebVTT format is lossier for some display and discovery features in Islandora. 
+These language codes will appear in the Closed Captioning portion of the Oral History viewer after they are ingested, provided that the language code has been identified in the administrative interface. However, only one WebVTT will be parsed and for display beneath the viewer and crosswalked for Solr indexing. This means that the WebVTT format is lossier for some display and discovery features in Islandora. On the other hand, sample .vtt files and tools are easier to locate as it is a supported standard. A [WebVTT Validator](https://github.com/annevk/webvtt) is available to  validate your mediatrack files.  A [demo](https://quuz.org/webvtt/) is also available. Note: Validator may or may not be up to date with current WebVTT specification.
