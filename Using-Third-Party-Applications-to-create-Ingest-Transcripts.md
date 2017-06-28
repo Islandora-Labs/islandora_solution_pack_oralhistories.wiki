@@ -22,7 +22,7 @@ YouTube allows transcripts to be created for uploaded videos. The transcripts ca
 
 ### oTranscribe (BETA)
 
-oTranscribe allows for the transcribing of recorded interviews. There is a [*web based*](http://otranscribe.com/) tool and a [*downloadable tool*](https://github.com/oTranscribe/oTranscribe). The downloadable tool takes some setup. [Jump to oTrascribe (BETA) Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Using-Third-Party-Applications-to-create-Ingest-Transcripts#otranscribe-beta-overview)
+oTranscribe allows for the transcribing of recorded interviews. There is a [web based](http://otranscribe.com/) tool and a [downloadable tool](https://github.com/oTranscribe/oTranscribe). The downloadable tool takes some setup. [Jump to oTrascribe (BETA) Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Using-Third-Party-Applications-to-create-Ingest-Transcripts#otranscribe-beta-overview)
 
 ### Inqscribe Overview
 
