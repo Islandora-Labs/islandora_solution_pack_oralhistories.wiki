@@ -50,7 +50,12 @@ Tiers are additional layers of information that can be added to your transcript 
 
 Unlike the custom XML format utilized by the module, [WebVTT is developed by the W3C](https://w3c.github.io/webvtt/). Also unlike the custom XML format utilized by the module, WebVTT files only support a single "tier" of information per file, and utilize multiple files in order to reflect different tiers of information. In the Oral History module, WebVTT files can be ingested as source files. Everything after an underscore (_) in the file name will be considered a language code. 
 
+**YES:**
 * sampletranscript_en.vtt
 * sampletranscript_fr.vtt
+
+**NO:**
+* sample_transcript_en.vtt
+* sample_transcript_fr.vtt
 
 These language codes will appear in the Closed Captioning portion of the Oral History viewer after they are ingested, provided that the language code has been identified in the administrative interface. However, only one WebVTT will be parsed and for display beneath the viewer and crosswalked for Solr indexing. This means that the WebVTT format is lossier for some display and discovery features in Islandora. On the other hand, sample .vtt files and tools are easier to locate as it is a supported standard. A [WebVTT Validator](https://github.com/annevk/webvtt) is available to  validate your mediatrack files.  A [demo](https://quuz.org/webvtt/) is also available. Note: Validator may or may not be up to date with current WebVTT specification.
