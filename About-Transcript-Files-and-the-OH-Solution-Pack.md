@@ -36,13 +36,15 @@ In the XML transcript, the structure is as follows
 </cues>
 ```
 
-## Recording speakers in the transcript
+### Recording speakers in the transcript
 
 * If only one person speaks throughout the interview, you do not have to add the stamp to each time cue. Just indicate the speaker at the beginning. For a sample XML transcript with a single tier and single speaker, [visit our testing repository](https://github.com/digitalutsc/testing/blob/master/OH%20testing%20objects/flyingfarmertranscriptsingletier.xml).
 
 * If multiple people speak throughout the interview, declare a speaker for each time cue. An example is provided, and the issue of speakers described in more detail [in the readme for the module](https://github.com/digitalutsc/islandora_solution_pack_oralhistories#transcript-file-formats). 
 
-## Multi-tiered transcripts
+### Multi-tiered transcripts
 
 Tiers are additional layers of information that can be added to your transcript that aren’t transcribed information. This can include translations, transliterations, annotations, and so on. Annotation and Transcription are enabled by default, but additional tiers can be defined in the administration screen for the module. 
+
+## WebVTT Format
 
