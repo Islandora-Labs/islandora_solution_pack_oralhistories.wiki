@@ -11,6 +11,15 @@ Note that these instructions may not always be entirely up to date, and edits ar
 
 This software can be purchased with an academic or student discount. [https://www.inqscribe.com/buy.html](https://www.inqscribe.com/buy.html). [Jump to Inqscribe Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Using-Third-Party-Applications-to-create-Ingest-Transcripts#inqscribe-overview)
 
+### Audacity
+
+Audacity is an open audio editing and recording program. Transcribing is possible in this program. You can transcribe the audio files as well as the audio from a video file (MOV/ MP4), but you will not be able to view the video in the process. This is a drawback if you believe there are important actions that need to be expressed in the text. Audacity is mainly a sound editing software, but it is possible to create a transcript in this program using the label feature. You can
+transcribe the audio from a video MOV or MP4 file but, you will not be able to watch the video. Audacity is a free program and can be downloaded from [http://www.audacityteam.org/download/](http://www.audacityteam.org/download/). [Jump to Audacity Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Using-Third-Party-Applications-to-create-Ingest-Transcripts#audacity-overview)
+
+### YouTube
+
+YouTube allows transcripts to be created for uploaded videos. The transcripts can be downloaded as .srt, .vtt and sbv files. As YouTube does not export transcripts as delimited files there is an added intermediate step of converting the file in OpenRefine. These can then be processed in openrefine to produce XML files.
+
 ### Inqscribe Overview
 
 #### A good transcript created in Inqscribe
@@ -71,11 +80,6 @@ names.
 ![Inqscribe Window Image 7](https://cloud.githubusercontent.com/assets/2915770/24310739/73d2cfd0-10a7-11e7-8d3e-57c2a2a8274c.png)
 
 
-### Audacity
-
-Audacity is an open audio editing and recording program. Transcribing is possible in this program. You can transcribe the audio files as well as the audio from a video file (MOV/ MP4), but you will not be able to view the video in the process. This is a drawback if you believe there are important actions that need to be expressed in the text. Audacity is mainly a sound editing software, but it is possible to create a transcript in this program using the label feature. You can
-transcribe the audio from a video MOV or MP4 file but, you will not be able to watch the video. Audacity is a free program and can be downloaded from [*http://www.audacityteam.org/download/*](http://www.audacityteam.org/download/). [Jump to Audacity Overview]
-
 ### Audacity Overview
 
 #### The Audacity Window
@@ -102,13 +106,12 @@ transcribe the audio from a video MOV or MP4 file but, you will not be able to w
 8.  When you are finished Make sure you save your work by going to File &gt; Save Project As…
 9.  Export the transcript by going to File&gt; Export Labels. Save the file with same name as the original audio/video, but with the extension .txt.
 
-### YouTube
-
-YouTube allows transcripts to be created for uploaded videos. The transcripts can be downloaded as .srt, .vtt and sbv files. As YouTube does not export transcripts as delimited files there is an added intermediate step of converting the file in OpenRefine. These can then be processed in openrefine to produce XML files.
 
 ### oTranscribe (BETA)
 
-oTranscribe allows for the transcribing of recorded interviews. There is a [*web based*](http://otranscribe.com/) tool and a [*downloadable tool*](https://github.com/oTranscribe/oTranscribe). The downloadable tool takes some setup.
+oTranscribe allows for the transcribing of recorded interviews. There is a [*web based*](http://otranscribe.com/) tool and a [*downloadable tool*](https://github.com/oTranscribe/oTranscribe). The downloadable tool takes some setup. [Jump to oTrascribe (BETA) Overview]
+
+### oTranscribe (BETA) Overview
 
 **Sample text-based output**
 
