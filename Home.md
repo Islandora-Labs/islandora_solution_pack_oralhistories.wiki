@@ -17,6 +17,10 @@ After installing the required modules, Solr must be modified to permit indexing 
 * [Converting tab delimited/text files created in Transcription Software into XML](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Converting-tab-delimited-text-files-created-in-Transcription-Software-into-XML)
 * [Final Ingest Package](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Final-Ingest-Package)
 
+### Front-End User Documentation
+
+* [Introduction for Users](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Users)
+
 ### Theming the Player
 
 * The module includes bootstrap files in ``oralhistories.info`` so that the Transcript UI viewer will work for non-bootstrap themes out of the box. However, if you are using a vanilla bootstrap theme (or a theme based off of a vanilla bootstrap theme) and are experiencing trouble relating to version conflicts or some as of yet unforeseen issue, you can likely delete ``bootstrap/css/oh-bootstrap-all.css`` and ``bootstrap/js/bootstrap.min.js`` from the ``oralhistories.info`` file.
@@ -26,9 +30,6 @@ After installing the required modules, Solr must be modified to permit indexing 
 The following diagram depicts the two possible ingest workflows of transcripts, using either xml or vtt format and the resulting functionality.
 [![ingest workflows](https://user-images.githubusercontent.com/2915770/26939917-d924ba26-4c46-11e7-8191-2074a0907841.png)](https://user-images.githubusercontent.com/2915770/26939917-d924ba26-4c46-11e7-8191-2074a0907841.png)
 
-### Front-End User Documentation
-
-* [Introduction for Users](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Introduction-for-Users)
 
 ### Resources
 
