@@ -20,6 +20,10 @@ transcribe the audio from a video MOV or MP4 file but, you will not be able to w
 
 YouTube allows transcripts to be created for uploaded videos. The transcripts can be downloaded as .srt, .vtt and sbv files. As YouTube does not export transcripts as delimited files there is an added intermediate step of converting the file in OpenRefine. These can then be processed in openrefine to produce XML files.
 
+### oTranscribe (BETA)
+
+oTranscribe allows for the transcribing of recorded interviews. There is a [*web based*](http://otranscribe.com/) tool and a [*downloadable tool*](https://github.com/oTranscribe/oTranscribe). The downloadable tool takes some setup. [Jump to oTrascribe (BETA) Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Using-Third-Party-Applications-to-create-Ingest-Transcripts#otranscribe-beta-overview)
+
 ### Inqscribe Overview
 
 #### A good transcript created in Inqscribe
@@ -107,9 +111,7 @@ names.
 9.  Export the transcript by going to File&gt; Export Labels. Save the file with same name as the original audio/video, but with the extension .txt.
 
 
-### oTranscribe (BETA)
 
-oTranscribe allows for the transcribing of recorded interviews. There is a [*web based*](http://otranscribe.com/) tool and a [*downloadable tool*](https://github.com/oTranscribe/oTranscribe). The downloadable tool takes some setup. [Jump to oTrascribe (BETA) Overview]
 
 ### oTranscribe (BETA) Overview
 
