@@ -1,7 +1,7 @@
 The Oral History module supports two types of transcript files on ingest. The different datastreams produced on ingest of either format depend on how you have configured the module. You can review a diagram of the workflow for both types of source files on the [documentation home page](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki#ingest-behaviour-for-xml-vs-webvtt-transcripts). There are pros and cons to both approaches. 
 
 * [Custom XML Format](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/About-Transcript-Files-and-the-OH-Solution-Pack#custom-xml-format)
-* WebVTT format
+* [WebVTT format](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/About-Transcript-Files-and-the-OH-Solution-Pack#webvtt-format)
 
 The Oral History module does not support transcripts with the following
 
