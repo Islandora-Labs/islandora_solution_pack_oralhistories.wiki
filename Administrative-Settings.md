@@ -3,25 +3,22 @@ The module is administered from
 appropriate permissions. From the screen, administrators can set the
 following options:
 
--   Create WEBVTT file for captions or subtitles.
+### Create WEBVTT file for captions or subtitles.
 
-    -   Will create WEBVTT file from transcript xml file based on
-        > "transcript" tier.
+* Will create WEBVTT file from transcript xml file based on "transcript" tier.
 
--   Enable captions/subtitles display
+### Enable captions/subtitles display
 
-    -   Display captions or subtitles on video player when WEBVTT
-        > file exists.
+* Display captions or subtitles on video player when WEBVTT file exists.
 
--   Enable transcript display
+### Enable transcript display
 
-    -   Display transcript synchronously with the video or audio.
+* Display transcript synchronously with the video or audio.
 
--   Display media and transcript side-by-side
+### Display media and transcript side-by-side
 
-    -   By default, the tran script will be displayed beneath the
-        > media object.
+* By default, the transcript will be displayed beneath the media object.
 
--   Display annotation tab
+### Display annotation tab
 
-    -   By default, the annotation tab will not be displayed.
+* By default, the annotation tab will not be displayed.
