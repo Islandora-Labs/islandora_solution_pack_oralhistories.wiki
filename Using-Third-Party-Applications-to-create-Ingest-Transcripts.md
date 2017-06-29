@@ -1,8 +1,8 @@
 Transcripts can be produced in any application that can export delimited text files that can be manipulated to describe:
 
-* A legible timecode
+* A legible timecode that can be converted to seconds (for example 00:00:23.10 can be converted to 23.1, which is the required format for ingest)
 * One or more speakers (optional)
-* Plain text
+* Plain text (UTF-8!)
 
 ## Software for Producing Transcripts
 
@@ -33,59 +33,38 @@ oTranscribe allows for the transcribing of recorded interviews. There is a [web 
 
 ## Converting tab delimited/text files created in Transcription Software into XML
 
-The files created in transcription software must be converted into XML to make it possible for ingest into Islandora. Following these instructions will result in files named TRANSCRIPT.xml. It is based on the conversion of a tab delimited file created in Inqscribe. To do this, you will need a spreadsheet software (such as excel) and Open Refine [*http://openrefine.org/*](http://openrefine.org/)
+### Inqscribe 
 
+This section describes the process of taking a tab delimited file and converting it into the XML ingest format, based on an Inqscribe workflow. Following these steps will result in files named TRANSCRIPT.xml. To perform these steps, you will need a spreadsheet software (such as excel) and Open Refine [*http://openrefine.org/*](http://openrefine.org/)
 
-[*http://digitalscholarship.utsc.utoronto.ca/projects/content/blogs/converting-spreadsheets-modsxml-using-open-refine*](http://digitalscholarship.utsc.utoronto.ca/projects/content/blogs/converting-spreadsheets-modsxml-using-open-refine)
+#### Converting timestamps
 
-**Important:** Use UTF-8 Unicode as your text encoding format! You can
-make sure you do this when you import the data into Excel.
+Inqscribe creates timecodes in a format 00:00:23.10, but the ingest format requires the format 23.1. 
 
-#### Converting the timestamps to seconds in Excel
-
-**Only use these steps for Inqscribe Transcripts**
-
-The islandora oral histories solution pack reads time as seconds.
-Instead of 00:00:23.10 it would need 23.1. To change the timestamp
-follow these steps:
-
-1.  Open Excel then go to File&gt; Open and select the transcript file you are working with and click open.
-
-2.  The Text Import Wizard will open. Click the next button until you get to step 3 of 3 then click Finish.
-
-3.  Remove all unicode encoded characters you see within the spreadsheet ex. Ôªø.
-
-4.  Rename the IN column START and the OUT column END.
-
-5.  Insert two new columns one following the IN column and one following the OUT column. Call the two new columns IN and OUT. This step can be seen below.
+1. Once the file has been imported, create new columns to accept the transformed time codes. The image below shows this step in Excel:
 
 ![Conversion Excel Image 11](https://cloud.githubusercontent.com/assets/2915770/24310879/fac3cbc0-10a7-11e7-948a-ea00703d584c.png)
 
-6.  You will now convert the time in the START and END columns into seconds. To do this insert the formula =A2\*86400 into the new IN Column (B2) and the formula =C2\*86400 into the new OUT column (D2). See Figure (x) for example.
+2. Convert the existing timecodes into seconds by using a formula such as `=A2\*86400` in the new "IN" column and `=C2\*86400` in the new "OUT" column. The image below shows this step in Excel.
 
 ![Conversion Seconds Image 6](https://cloud.githubusercontent.com/assets/2915770/24310896/107a4ec6-10a8-11e7-9019-7af096c1b20d.png)
 
-6.  At this stage you will copy down the formula you just inserted. To do this click the cell where you just entered the formula. Then bring your cursor to the bottom right corner of that cell until it turns into a solid black cross and then double click. The format of the IN and OUT columns should match figure (x) seen below.
+3. Copy the formula for the entire column. The format of the IN and OUT columns should match the image below.
 
 ![Conversion column Image 3](https://cloud.githubusercontent.com/assets/2915770/24310898/11f6be74-10a8-11e7-9ef3-d46cf972fc44.png)
 
-7.  Save the file as a tab delimited file. Go to File&gt; Save As... Ensure that tab delimited file is selected in the format box and click save.
+4. Save this as a tab delimited file. Your second are now in the correct format. 
 
-#### Steps to create XML from Inqscribe Tab Delimited File Using Open Refine
+#### Processing a corrected tab delimited file to produce XML
 
-**(Only use these steps for Inqscribe transcripts)**
-
-1.  Open OpenRefine
-
-2.  Click the Browse button and select the file you are working with and click Next&gt;Create Project. Make sure the character encoding is UTF-8 in before creating the project.
-
-3.  **Remove** the START column and the END column with the time format 00:00.0. To do this click the down arrow in the header of the column title then click Edit column&gt;Remove this column. See example below.
+1. Create a project with your corrected tab delimited file. Make sure the encoding is UTF-8.
+2. Delete any extra time columns with the wrong format from the last step. The image below depicts this step.
 
 ![Conversion openrefine Image 8](https://cloud.githubusercontent.com/assets/2915770/24310917/243c7ace-10a8-11e7-93c2-7dad7e4eeb9d.png)
 
-4.  To begin the process of exporting the table to XML click Export&gt; Templating. The Templating Export box will appear.
+3. Export using the "templating" option, and in the export template box, copy and paste something like the following below: 
 
-5.  Copy and paste the text below into your the Templating Export box. Ensure that you match the appropropriate text to the input box using the bold headers as guides.
+Ensure that you match the appropriate text to the input box using the bold headers as guides.
 
 **prefix**
 
@@ -165,36 +144,26 @@ The resulting file should match this format:
 </cue>
 ```
 
-### Converting a Tab Delimited File created in Audacity into XML
+### Audacity
 
-**Follow these steps if you created a transcript using Audacity**
-
-1.  Open OpenRefine
-
-2.  Click the Browse button and select the file you are working with and click Next. Find the box labeled “line(s) as column headers” located at the bottom right of the screen and change 1 to 0. Click the Create Project button located at the top right of the screen. See example below.
+In OpenRefine, you can also create a project based on the tab delimited export of an Audacity file. However, you may need to change the column header line to 0 (instead of 1). Here is an image depicting the creation of a project in Open Refine from an Audacity file:
 
 ![Conversion openrefine check Image 9](https://cloud.githubusercontent.com/assets/2915770/24310933/3950b484-10a8-11e7-8553-6c076182544d.png)
 
-1.  We now need to create a new column for speaker name. The speaker name information will be contained in column 3. To create the new column click the down arrow next to the column 3 header then click Edit column&gt; Split into several columns…. A box titled split Column 3 into several columns. Change the Separator to : and click OK. An example can be seen below.
+The speaker name must be added at column 3 and the appropriate information added by dividing data between columns (using the colon as a separator). See an image below of this process in OpenRefine. 
 
 ![Conversion openrefine split Image 5](https://cloud.githubusercontent.com/assets/2915770/24310886/01739ce8-10a8-11e7-8c3c-c9ddda424fb3.png)
 
-1.  You now need to change the column headers. To do this click the down arrow beside the column headers then click Edit column&gt; Rename this column. Enter the new name and click OK. Please see example below. You new column headers should be:
+Column header names must also be altered to match the export format. For example:
 
-    -   IN (Replacing Column 1)
-
-    -   OUT (Replacing Column 2)
-
-    -   SPEAKER (Replacing Column 3 1)
-
-    -   TRANSCRIPT (Replacing Column 3 2)
+* IN (Replacing Column 1)
+* OUT (Replacing Column 2)
+* SPEAKER (Replacing Column 3 1)
+* TRANSCRIPT (Replacing Column 3 2)
 
 ![Conversion openrefine result Image 12](https://cloud.githubusercontent.com/assets/2915770/24310881/fc9b53e6-10a7-11e7-8522-0c654dc8f89a.png)
 
-
-4.  To begin the process of exporting the table to XML click Export&gt; Templating. The Templating Export box will appear.
-
-5.  Copy and paste the text below into your the Templating Export box. Ensure that you match the appropropriate text to the input box using the bold headers. Then click the Export button. Give file the appropriate name and place in the appropriate directory.
+As above, the data must be templated into XML. Below is an example of a template that can be used to create a transcript.
 
 **prefix**
 
@@ -238,7 +207,7 @@ none
 </cues>
 ```
 
-8.  The resulting XML file should have the structure seen below
+The resulting XML file should have a structure like this:
 
 **Final Result**
 
@@ -272,215 +241,7 @@ none
 </cue>
 ```
 
-
-
-
-
-
-
-
-
-
-Note that this process can also be used to automate the creation of MODS metadata. A description of a workflow for producing MODS metadata from spreadsheets is provided below.
-
-### Create MODS metadata
-
-Create a table containing the metadata using google sheets
-
-Follow the steps below to create MODS metadata pertaining to the video
-file to be ingested into Islandora:
-
-1.  Go to the Google Sheet:
-    > [*https://docs.google.com/spreadsheets/d/16AyEKRdqaWWj9Yeo9prmvZiKNonDEJg9FI2hLF26ukE/edit?usp=sharing*](https://docs.google.com/spreadsheets/d/16AyEKRdqaWWj9Yeo9prmvZiKNonDEJg9FI2hLF26ukE/edit?usp=sharing).
-
-2.  Make sure to create a copy of the spreadsheet to work on for each
-    > metadata record created. To create a copy go to file&gt;create
-    > a copy.
-
-3.  Enter the appropriate metadata into the copy starting at line 2
-    > overwriting the cells containing descriptions. Delete all metadata
-    > in the following rows that do not pertain to your video or
-    > audio recording.
-
-4.  Save your file as a tab delimited format by going to File&gt;
-    > Download as &gt; Tab-separated Variables (TSV)
-
-### Convert Metadata table in MODS XML
-
-1.  Open OpenRefine
-
-2.  Click browse and select the metadata TSV file you are working with.
-    > Click next&gt; Create Project.
-
-3.  To begin the process of exporting the table to XML click
-    > Export&gt; Templating. The Templating Export box will appear.
-
-4.  Copy and paste the text below into your the Templating Export box.
-    > Ensure that you match the appropropriate text to the input box
-    > using the bold headers. Then click the Export button. Give file
-    > the appropriate name and place in the appropriate directory.
-
-**Prefix**
-
-```xml
-<mods xmlns="http://www.loc.gov/mods/v3" 
-xmlns:mods="http://www.loc.gov/mods/v3"
-xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-xmlns:xlink="http://www.w3.org/1999/xlink">
-```
-
-**Row Template (IMPORTANT: replace sound\_recording with videorecording
-if your oral history is a video)**
-
-```xml
-<titleInfo>
-	<title>{{cells["Title"].value}}</title>
-	<subTitle>{{cells["Subtitle"].value}}</subTitle>
-</titleInfo>
-<name type="personal">
-	<namePart>{{cells["Name"].value}}</namePart>
-	<role>
-		<roleTerm authority="marcrelator" type="text">{{cells["Role of Name"].value}}</roleTerm>
-	</role>
-</name>
-<name type="personal">
-	<namePart>{{cells["Name2"].value}}</namePart>
-	<role>
-		<roleTerm authority="marcrelator" type="text">{{cells["Role of Name 2"].value}}</roleTerm>
-	</role>
-</name>
-<typeOfResource></typeOfResource>
-<genre/>
-<originInfo>
-	<dateIssued>{{cells["Date"].value}}</dateIssued>
-	<publisher/>
-	<place>
-		<placeTerm authority="marccountry"/>
-	</place>
-	<place>
-		<placeTerm type="text"/>
-	</place>
-</originInfo>
-<language>
-	<languageTerm authority="iso639-2b" type="code">{{cells["Language1"].value}}</languageTerm>
-</language>
-<language>
-	<languageTerm authority="iso639-2b" type="code">{{cells["Language2"].value}}</languageTerm>
-</language>
-<language>
-	<languageTerm authority="iso639-2b" type="code">{{cells["Language3"].value}}</languageTerm>
-</language>
-<abstract>{{cells["Description"].value}}</abstract>
-<identifier/>
-<physicalDescription>
-	<form authority="marccategory">sound_recording</form>
-	<extent/>
-</physicalDescription>
-<note/>
-<subject>
-	<topic>{{cells["Topic1"].value}}</topic>
-	<topic>{{cells["Topic2"].value}}</topic>
-	<topic>{{cells["Topic3"].value}}</topic>
-	<topic>{{cells["Topic4"].value}}</topic>
-	<geographic/>
-	<temporal/>
-	<hierarchicalGeographic>
-		<continent>{{cells["Continent"].value}}</continent>
-		<country>{{cells["Country"].value}}</country>
-		<province>{{cells["Province"].value}}</province>
-		<region/>
-		<county/>
-		<city>{{cells["City"].value}}</city>
-		<citySection>{{cells["City Section"].value}}</citySection>
-	</hierarchicalGeographic>
-	<cartographics>
-		<coordinates>{{cells["Coordinates"].value}}</coordinates>
-	</cartographics>
-</subject>undefined</mods>
-```
-
-**Row Separator**
-
-none
-
-**For Suffix**
-
-```xml
-</mods>
-```
-
-**Final Result**
-
-```xml
-<mods
-	xmlns="http://www.loc.gov/mods/v3"
-	xmlns:mods="http://www.loc.gov/mods/v3"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xmlns:xlink="http://www.w3.org/1999/xlink">
-	<titleInfo>
-		<title>Title of Oral History</title>
-		<subTitle/>
-	</titleInfo>
-	<name type="personal">
-		<namePart>Kim Day</namePart>
-		<role>
-			<roleTerm authority="marcrelator" type="text">Speaker</roleTerm>
-		</role>
-	</name>
-	<typeOfResource>moving image</typeOfResource>
-	<genre/>
-	<originInfo>
-		<dateIssued>2001-05-21</dateIssued>
-		<publisher/>
-		<place>
-			<placeTerm authority="marccountry"/>
-		</place>
-		<place>
-			<placeTerm type="text"/>
-		</place>
-	</originInfo>
-	<language>
-		<languageTerm authority="iso639-2b" type="code">fre</languageTerm>
-	</language>
-	<abstract>A description of the video goes here</abstract>
-	<identifier/>
-	<physicalDescription>
-		<form authority="marccategory">sound_recording</form>
-		<extent/>
-	</physicalDescription>
-	<note></note>
-	<subject>
-		<topic>cold</topic>
-		<geographic/>
-		<temporal/>
-		<hierarchicalGeographic>
-			<continent>North America</continent>
-			<country>Canada</country>
-			<province>Ontario</province>
-			<region/>
-			<county/>
-			<city>Toronto</city>
-			<citySection>Scarborough</citySection>
-		</hierarchicalGeographic>
-		<cartographics>
-			<coordinates>43.787098, -79.185808</coordinates>
-		</cartographics>
-		<topic>winter</topic>
-		<topic>city life</topic>
-	</subject>
-	<language/>
-	<name type="personal">
-		<namePart>Merle Haggard</namePart>
-		<role>
-			<roleTerm authority="marcrelator" type="text">Interviewer</roleTerm>
-		</role>
-	</name>
-	<language>
-		<languageTerm authority="iso639-2b" type="code">eng</languageTerm>
-	</language>
-</mods>
-```
-
+Note that this process of taking a spreadsheet and templating a MODS file export can also be used to create MODS metadata from a spreadsheet. See for example [*http://digitalscholarship.utsc.utoronto.ca/projects/content/blogs/converting-spreadsheets-modsxml-using-open-refine*](http://digitalscholarship.utsc.utoronto.ca/projects/content/blogs/converting-spreadsheets-modsxml-using-open-refine) 
 
 ### Inqscribe Overview
 
