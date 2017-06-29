@@ -26,7 +26,7 @@ Note that this option is not tested and is marked for deprecation in the next re
 
 ### Specify VTT default language code(s)
 
-If you have used WebVTT as your ingest format, and have uploaded multiple WebVTTs, then you've likely specified the language of each file, as per instructions, with an underscore followed by a language code (something like transcript_en). In order for these to appear in the closed captioning viewer, you now must define the language code in this box. We recommend using the ISO 639-1 language code for default language tracks. 
+If you have used WebVTT as your ingest format, and have uploaded multiple WebVTTs, then you've likely specified the language of each file, as per instructions, with an underscore followed by a language code (something like transcript_en). In order for these to appear in the closed captioning viewer, you now must define the language code in this box. We recommend using the ISO 639-1 language code for language tracks. 
 
 ### Generate datastream for WebVTT indexing
 
@@ -34,4 +34,4 @@ _By default, a datastream for solr indexing will be created when vtt is ingested
 
 Only use this option if the source files you are ingesting are WebVTT. If you have this feature on and you ingest an XML file as your source file, you will get the base XML file, the webVTT crosswalk, and then another index file for the webVTT file. This is not desirable as it could lead to double entries in your solr index. 
 
-Note that this only occurs for one of the webVTTs. If you have ingested multiple webVTTs, only one is indexed. 
+For each ingested WebVTT, a corresponding index track is generated.
