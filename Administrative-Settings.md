@@ -2,7 +2,7 @@ The module is administered from **admin/islandora/solution\_pack\_config/oralhis
 
 ### Create WEBVTT file for captions or subtitles.
 
-_Will create WEBVTT file from transcript XML file based on "transcript" tier. _
+_Will create WEBVTT file from transcript XML file based on "transcript" tier._
 
 You need to set this option if you are using the XML ingest format but wish to enable closed captioning. 
 
@@ -14,13 +14,13 @@ This will give you access to the closed captioning features of the player. You c
 
 ### Enable transcript display
 
-_Display transcript synchronously with the video or audio. _
+_Display transcript synchronously with the video or audio._
 
 This option refers to the panel below the video and audio file that shows the full transcript, and highlights cues as the video plays. If you deselect this option, you can still have access to closed captioning features, and your transcripts are still indexed. 
 
 ### Display media and transcript side-by-side
 
-_By default, the transcript will be displayed beneath the media object. _
+_By default, the transcript will be displayed beneath the media object._
 
 Note that this option is not tested and is marked for deprecation in the next release. If you use this feature and would like to see it supported, please contact us to discuss. 
 
