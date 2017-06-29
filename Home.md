@@ -20,7 +20,6 @@ After installing the required modules, Solr must be modified so that transcripts
 * [Supported Audio and Video File Formats](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Supported-Audio-and-Video-File-Formats)
 * [About Transcript Files and the OH Solution Pack](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/About-Transcript-Files-and-the-OH-Solution-Pack)
 * [Using Third Party Applications to Create Transcripts](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Using-Third-Party-Applications-to-create-Ingest-Transcripts)
-* [Ingest Package](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki/Ingest-Package)
 
 
 ### Theming the Player
