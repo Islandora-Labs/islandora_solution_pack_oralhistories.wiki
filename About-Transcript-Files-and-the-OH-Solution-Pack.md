@@ -35,6 +35,7 @@ In the XML transcript, the structure is as follows
 
 </cues>
 ```
+Validators have been written for the XML format required by the module, and are available in the `tests` folder or [directly from this link.](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/tree/7.x/tests/xml-validators)
 
 ### Recording speakers in the transcript
 
