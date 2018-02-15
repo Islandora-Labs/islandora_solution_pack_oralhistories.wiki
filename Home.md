@@ -31,6 +31,8 @@ After installing the required modules, Solr must be modified so that transcripts
 The following diagram depicts the two possible ingest workflows of transcripts, using either xml or vtt format and the resulting functionality.
 [![ingest workflows](https://user-images.githubusercontent.com/2915770/26939917-d924ba26-4c46-11e7-8191-2074a0907841.png)](https://user-images.githubusercontent.com/2915770/26939917-d924ba26-4c46-11e7-8191-2074a0907841.png)
 
+[Sample MEDIATRACKXML]
+
 ### Using the Oral Histories SP within the Islandora Ecosystem
 
 - TRANSCRIPT DSID
