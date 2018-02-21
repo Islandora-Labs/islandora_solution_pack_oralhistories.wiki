@@ -1,4 +1,4 @@
-### [Islandora Oral History Solution Pack Documentation 7.x-1.9 Home](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki)
+### [Islandora Oral History Solution Pack Documentation 7.x-1.10 Home](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/wiki)
 
 * [Overview](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/blob/7.x/README.md)
 * [Installation](https://github.com/digitalutsc/islandora_solution_pack_oralhistories/blob/7.x/README.md#installation)
