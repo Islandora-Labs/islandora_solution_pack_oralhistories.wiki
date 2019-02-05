@@ -27,7 +27,7 @@ Tests are performed on the current and last released version of most supported s
 
 The following are roughly the steps and principles we follow to complete testing.
 
-1.  After an official Islandora release is completed and the testing VM is provided, we modify our [testing spreadsheet](https://docs.google.com/spreadsheets/d/1QjUtGCo7VHdoiuPjXSpK-NV8iN0HweHk9k88eurS1Ow/edit?usp=sharing) to reflect code changes since the last release and ensure we have the correct versions of modules, themes, and browsers installed and configured as per the instructions. 
+1.  After an official Islandora release is completed and the testing VM is provided, we modify our [testing spreadsheet](https://docs.google.com/spreadsheets/d/1ljg71DGi0cErYmHqOvwYZHGa8hMmZwQyLH0qHV43btQ/edit#gid=0) to reflect code changes since the last release and ensure we have the correct versions of modules, themes, and browsers installed and configured as per the instructions. 
 2. We then copy the [testing spreadsheet](https://docs.google.com/spreadsheets/d/1ljg71DGi0cErYmHqOvwYZHGa8hMmZwQyLH0qHV43btQ/edit?usp=sharing). This is the version we fill out during testing. Note: we use the Drupal [masquerade module](https://www.drupal.org/project/masquerade) to permit switches between test accounts.
 3. We create relevant roles with appropriate permissions to use in our testing. 
 4. We ingest test material from our [testing Github repository](https://github.com/digitalutsc/testing).
