@@ -2,7 +2,7 @@
 
 The following document describes the scope of the testing for this module.  These are tests designed to be performed by users and do not reflect the automated code-based testing that has been developed for the module. 
 
-Results from testing can be found in the tests folder in the repository. A template for testing is available in our [testing Github repository](https://github.com/digitalutsc/testing). A [google spreadsheet](https://docs.google.com/spreadsheets/d/1ljg71DGi0cErYmHqOvwYZHGa8hMmZwQyLH0qHV43btQ/edit?usp=sharing)is available and open on Google Docs with the tests. 
+Results from testing can be found in the tests folder in the repository. A template for testing is available in our [testing Github repository](https://github.com/digitalutsc/testing). A [google spreadsheet](https://docs.google.com/spreadsheets/d/1gTOGXbHcmD7PrUI-lXagKNwXA-9mKj6csZeR5iBk2QE/edit?usp=sharing) is available and open on Google Docs with the tests. 
 
 
 ## Scope
