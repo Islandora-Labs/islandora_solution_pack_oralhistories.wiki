@@ -49,16 +49,27 @@ Tiers are additional layers of information that can be added to your transcript 
 
 ## WebVTT Format
 
-Unlike the custom XML format utilized by the module, [WebVTT is developed by the W3C](https://w3c.github.io/webvtt/). Also unlike the custom XML format utilized by the module, WebVTT files only support a single "tier" of information per file, and utilize multiple files in order to reflect different tiers of information. In the Oral History module, WebVTT files can be ingested as source files. Everything after an underscore (_) in the file name will be considered a language code. 
+Unlike the custom XML format utilized by the module, [WebVTT is developed by the W3C](https://w3c.github.io/webvtt/). Also unlike the custom XML format utilized by the module, WebVTT files only support a single "tier" of information per file, and utilize multiple files in order to reflect different tiers of information. In the Oral History module, WebVTT files can be ingested as source files. Everything after an underscore (_) in the file name will be considered a language code. Using ISO 639-1 language codes is recommended. Example: EN, FR, ES
 
 **YES:**
+* sampletranscript.vtt
 * sampletranscript_en.vtt
 * sampletranscript_fr.vtt
+* 0012-004308-000000-0002.vtt
+
+![Screen Shot of language dropdown](https://user-images.githubusercontent.com/2738244/68030170-3a4a9500-fc8f-11e9-918e-24822523604c.png)
 
 **NO:**
+* sample_transcript.vtt
 * sample_transcript_en.vtt
 * sample_transcript_fr.vtt
+* 0012_004308_000000_0002_en.vtt
+* 0012_004308_000000_0002_fr.vtt
 
-These language codes will appear in the Closed Captioning portion of the Oral History viewer after they are ingested, provided that the language code has been identified in the administrative interface. However, only one WebVTT will be parsed and for display beneath the viewer and crosswalked for Solr indexing. This means that the WebVTT format is lossier for some display and discovery features in Islandora. On the other hand, sample .vtt files and tools are easier to locate as it is a supported standard. A [WebVTT Validator](https://github.com/annevk/webvtt) is available to  validate your mediatrack files.  A [demo](https://quuz.org/webvtt/) is also available. Note: Validator may or may not be up to date with current WebVTT specification.
+0012_**004308**_000000_0002.vtt results in the language selection to be **004308**.
+
+![Screen Shot of bad vtt file naming](https://user-images.githubusercontent.com/2738244/68030706-79c5b100-fc90-11e9-9fbe-3184343e4540.png)
+
+These language codes will appear in the Closed Captioning portion of the Oral History viewer after they are ingested, provided that the language code has been identified in the administrative interface. However, only one WebVTT will be parsed and for display beneath the viewer and crosswalked for Solr indexing. This means that the WebVTT format is lossier for some display and discovery features in Islandora. On the other hand, sample .vtt files and tools are easier to locate as it is a supported standard. A [WebVTT Validator](https://github.com/annevk/webvtt) is available to  validate your mediatrack files. A [demo](https://quuz.org/webvtt/) is also available. Note: Validator may or may not be up to date with current WebVTT specification.
 
 Note that not all of WebVTT's features are supported by the module. We are exploring the use of things like [cue language span](https://w3c.github.io/webvtt/#webvtt-cue-language-span) in future versions of the software. 
